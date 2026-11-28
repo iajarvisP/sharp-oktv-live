@@ -1,175 +1,753 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD-JAPAN（新闻／文化旅行）" group-title="日本 · 英语",NHK WORLD-JAPAN（新闻／文化旅行）
-https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:-1 tvg-id="NTVNews.jp" tvg-name="日テレNEWS（Rチャンネル）" group-title="日本 · 日语新闻",日テレNEWS（Rチャンネル）
-https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="FNNPrimeOnline.jp" tvg-name="FNN プライムオンライン（Rチャンネル）" group-title="日本 · 日语新闻",FNN プライムオンライン（Rチャンネル）
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="MBSNews.jp" tvg-name="MBSニュース（Rチャンネル）" group-title="日本 · 日语新闻",MBSニュース（Rチャンネル）
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="Weathernews.jp" tvg-name="ウェザーニュースLiVE（天气）" group-title="日本 · 日语新闻",ウェザーニュースLiVE（天气）
-https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
-#EXTINF:-1 tvg-id="FastEntNews.jp" tvg-name="エンタメニュース（娱乐资讯）" group-title="日本 · 日语新闻",エンタメニュース（娱乐资讯）
-https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
-#EXTINF:-1 tvg-id="TezukaRChannel.jp" tvg-name="手塚プロダクションTV（动画）" group-title="日本 · 日语娱乐",手塚プロダクションTV（动画）
-https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="EnkaRChannel.jp" tvg-name="演歌・歌謡（音乐）" group-title="日本 · 日语娱乐",演歌・歌謡（音乐）
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="ShogiRChannel.jp" tvg-name="将棋（Rチャンネル）" group-title="日本 · 日语娱乐",将棋（Rチャンネル）
-https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
-#EXTINF:-1 tvg-id="FastJidaigeki.jp" tvg-name="時代劇TV（时代剧）" group-title="日本 · 日语娱乐",時代劇TV（时代剧）
-https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
-#EXTINF:-1 tvg-id="LeminoTVFast.jp" tvg-name="LeminoTV（综艺）" group-title="日本 · 日语娱乐",LeminoTV（综艺）
-https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
-#EXTINF:-1 tvg-id="FastEntAsia.jp" tvg-name="エンタメ・アジア（亚洲剧集）" group-title="日本 · 日语娱乐",エンタメ・アジア（亚洲剧集）
-https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
-#EXTINF:-1 tvg-id="AnimaxFree.jp" tvg-name="アニマックス FREE（动画）" group-title="日本 · 日语娱乐",アニマックス FREE（动画）
-https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
-#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" group-title="日本 · 日语购物",ショップチャンネル
-https://stream3.shopch.jp/HLS/master.m3u8
-#EXTINF:-1 tvg-id="QVC.jp" tvg-name="QVC Japan" group-title="日本 · 日语购物",QVC Japan
-https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
-#EXTINF:-1 tvg-id="RurubuMirutabi.jp" tvg-name="観るたび by るるぶ（旅行）" group-title="日本 · 日语旅行",観るたび by るるぶ（旅行）
-https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
-#EXTINF:-1 tvg-id="FastCampOutdoor.jp" tvg-name="キャンプ・アウトドア（露营户外）" group-title="日本 · 日语旅行",キャンプ・アウトドア（露营户外）
-https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
-#EXTINF:-1 tvg-id="MarugotoHokkaido.jp" tvg-name="丸ごと北海道（地方节目精选）" group-title="日本 · 日语地方节目",丸ごと北海道（地方节目精选）
-https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
-#EXTINF:-1 tvg-id="TokaiLocipo.jp" tvg-name="東海ロキポ（地方节目精选）" group-title="日本 · 日语地方节目",東海ロキポ（地方节目精选）
-https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
-#EXTINF:-1 tvg-id="MarugotoKyushu.jp" tvg-name="丸ごと九州（地方节目精选）" group-title="日本 · 日语地方节目",丸ごと九州（地方节目精选）
-https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
-#EXTINF:-1 tvg-id="FastBusinessPremium.jp" tvg-name="ビジネス・プレミアム（财经专题）" group-title="日本 · 日语财经",ビジネス・プレミアム（财经专题）
-https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
-#EXTINF:-1 tvg-id="PiaRakugo.jp" tvg-name="ぴあ落語ざんまい（落语）" group-title="日本 · 日语文化",ぴあ落語ざんまい（落语）
-https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
-#EXTINF:-1 tvg-id="IgoShogiLight.jp" tvg-name="囲碁・将棋ライト" group-title="日本 · 日语文化",囲碁・将棋ライト
-https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
-#EXTINF:-1 tvg-id="FastPetTV.jp" tvg-name="ペットTV（宠物）" group-title="日本 · 日语生活",ペットTV（宠物）
-https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
-#EXTINF:-1 tvg-id="FastKyoGohan.jp" tvg-name="今日のごはんなに？（美食）" group-title="日本 · 日语生活",今日のごはんなに？（美食）
-https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
-#EXTINF:-1 tvg-id="FashionPlusJP.jp" tvg-name="FASHIONPLUS（时尚）" group-title="日本 · 日语生活",FASHIONPLUS（时尚）
-https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
-#EXTINF:-1 tvg-id="GolfLifeFast.jp" tvg-name="GOLF LIFE（高尔夫）" group-title="日本 · 日语体育",GOLF LIFE（高尔夫）
+#EXTINF:-1 tvg-id="GolfLifeFast.jp" tvg-name="GOLF LIFE（高尔夫）" group-title="日本｜体育",GOLF LIFE（高尔夫）
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
-#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="港台电视 31（RTHK TV 31）" group-title="香港 · 粤语",港台电视 31（RTHK TV 31）
+#EXTINF:-1 tvg-id="NTVProWrestling.jp" tvg-name="NTV Pro Wrestling（日视摔角）" group-title="日本｜体育",NTV Pro Wrestling（日视摔角）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-pro-wrestling-hls-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="FuelTVRakuten.jp" tvg-name="FUEL TV（日本 Rチャンネル）" group-title="日本｜体育",FUEL TV（日本 Rチャンネル）
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01074-fueltv-fueltvjpcmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="TezukaRChannel.jp" tvg-name="手塚プロダクションTV（动画）" group-title="日本｜动漫",手塚プロダクションTV（动画）
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="AnimaxFree.jp" tvg-name="アニマックス FREE（动画）" group-title="日本｜动漫",アニマックス FREE（动画）
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+#EXTINF:-1 tvg-id="MarugotoHokkaido.jp" tvg-name="丸ごと北海道（地方节目精选）" group-title="日本｜地方电视",丸ごと北海道（地方节目精选）
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 tvg-id="TokaiLocipo.jp" tvg-name="東海ロキポ（地方节目精选）" group-title="日本｜地方电视",東海ロキポ（地方节目精选）
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 tvg-id="MarugotoKyushu.jp" tvg-name="丸ごと九州（地方节目精选）" group-title="日本｜地方电视",丸ごと九州（地方节目精选）
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 tvg-id="KyushuOkinawaMachineta.jp" tvg-name="九州・沖縄 街ネタ" group-title="日本｜地方电视",九州・沖縄 街ネタ
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-local-contents-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="EnkaRChannel.jp" tvg-name="演歌・歌謡（音乐）" group-title="日本｜影视娱乐",演歌・歌謡（音乐）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="ShogiRChannel.jp" tvg-name="将棋（Rチャンネル）" group-title="日本｜影视娱乐",将棋（Rチャンネル）
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="FastJidaigeki.jp" tvg-name="時代劇TV（时代剧）" group-title="日本｜影视娱乐",時代劇TV（时代剧）
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+#EXTINF:-1 tvg-id="LeminoTVFast.jp" tvg-name="LeminoTV（综艺）" group-title="日本｜影视娱乐",LeminoTV（综艺）
+https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+#EXTINF:-1 tvg-id="FastEntAsia.jp" tvg-name="エンタメ・アジア（亚洲剧集）" group-title="日本｜影视娱乐",エンタメ・アジア（亚洲剧集）
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+#EXTINF:-1 tvg-id="PlaybaRakuten.jp" tvg-name="ぷれいば！（游戏）" group-title="日本｜影视娱乐",ぷれいば！（游戏）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="PiaRakugo.jp" tvg-name="ぴあ落語ざんまい（落语）" group-title="日本｜文化生活",ぴあ落語ざんまい（落语）
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+#EXTINF:-1 tvg-id="IgoShogiLight.jp" tvg-name="囲碁・将棋ライト" group-title="日本｜文化生活",囲碁・将棋ライト
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+#EXTINF:-1 tvg-id="FastPetTV.jp" tvg-name="ペットTV（宠物）" group-title="日本｜文化生活",ペットTV（宠物）
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+#EXTINF:-1 tvg-id="FastKyoGohan.jp" tvg-name="今日のごはんなに？（美食）" group-title="日本｜文化生活",今日のごはんなに？（美食）
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 tvg-id="FashionPlusJP.jp" tvg-name="FASHIONPLUS（时尚）" group-title="日本｜文化生活",FASHIONPLUS（时尚）
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+#EXTINF:-1 tvg-id="RakutenMahjong.jp" tvg-name="麻雀（乐天编排）" group-title="日本｜文化生活",麻雀（乐天编排）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-mahjong-cmaf1-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="WanNyanRakuten.jp" tvg-name="ワンニャンチャンネル（宠物）" group-title="日本｜文化生活",ワンニャンチャンネル（宠物）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-pet-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="CGNJapan.jp" tvg-name="CGN Japan（日本语文教）" group-title="日本｜文化生活",CGN Japan（日本语文教）
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD-JAPAN（新闻／文化旅行）" group-title="日本｜新闻财经",NHK WORLD-JAPAN（新闻／文化旅行）
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="NTVNews.jp" tvg-name="日テレNEWS（Rチャンネル）" group-title="日本｜新闻财经",日テレNEWS（Rチャンネル）
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="FNNPrimeOnline.jp" tvg-name="FNN プライムオンライン（Rチャンネル）" group-title="日本｜新闻财经",FNN プライムオンライン（Rチャンネル）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="MBSNews.jp" tvg-name="MBSニュース（Rチャンネル）" group-title="日本｜新闻财经",MBSニュース（Rチャンネル）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="Weathernews.jp" tvg-name="ウェザーニュースLiVE（天气）" group-title="日本｜新闻财经",ウェザーニュースLiVE（天气）
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-id="FastEntNews.jp" tvg-name="エンタメニュース（娱乐资讯）" group-title="日本｜新闻财经",エンタメニュース（娱乐资讯）
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+#EXTINF:-1 tvg-id="FastBusinessPremium.jp" tvg-name="ビジネス・プレミアム（财经专题）" group-title="日本｜新闻财经",ビジネス・プレミアム（财经专题）
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+#EXTINF:-1 tvg-id="NTVNewsSelect.jp" tvg-name="日テレNEWSセレクト" group-title="日本｜新闻财经",日テレNEWSセレクト
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="KyodoNews.jp" tvg-name="共同通信News" group-title="日本｜新闻财经",共同通信News
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="OriconNews.jp" tvg-name="オリコンニュース" group-title="日本｜新闻财经",オリコンニュース
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news2cmafhls-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="RurubuMirutabi.jp" tvg-name="観るたび by るるぶ（旅行）" group-title="日本｜旅游纪录片",観るたび by るるぶ（旅行）
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 tvg-id="FastCampOutdoor.jp" tvg-name="キャンプ・アウトドア（露营户外）" group-title="日本｜旅游纪录片",キャンプ・アウトドア（露营户外）
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" group-title="日本｜购物",ショップチャンネル
+https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 tvg-id="QVC.jp" tvg-name="QVC Japan" group-title="日本｜购物",QVC Japan
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 tvg-id="GSTV.jp" tvg-name="GSTV（珠宝购物）" group-title="日本｜购物",GSTV（珠宝购物）
+https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="港台电视 31（RTHK TV 31）" group-title="香港｜粤语综合",港台电视 31（RTHK TV 31）
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 tvg-id="TaiwanPlusTV.tw" tvg-name="TaiwanPlus TV（新闻／文化旅行）" group-title="台湾 · 英语",TaiwanPlus TV（新闻／文化旅行）
-https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="BeautifulLifeTV.tw" tvg-name="人间卫视 BLTV（文化／佛教）" group-title="台湾 · 国语文化",人间卫视 BLTV（文化／佛教）
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 tvg-id="CGNTVChinese.tw" tvg-name="CGN 中文台（福音／文化）" group-title="台湾 · 国语文化",CGN 中文台（福音／文化）
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV（新闻／文化）" group-title="韩国 · 英语",Arirang TV（新闻／文化）
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="KTV.kr" tvg-name="KTV 국민방송（公共事务）" group-title="韩国 · 韩语",KTV 국민방송（公共事务）
-https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="GugakTV.kr" tvg-name="국악방송 Gugak TV（传统音乐）" group-title="韩国 · 韩语",국악방송 Gugak TV（传统音乐）
-https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="EBS 1（教育／纪录片）" group-title="韩国 · 韩语",EBS 1（教育／纪录片）
-https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-id="EBS2TV.kr" tvg-name="EBS 2（教育）" group-title="韩国 · 韩语",EBS 2（教育）
-https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCDaejeon.kr" tvg-name="大田 MBC（地方综合）" group-title="韩国 · 韩语地方电视",大田 MBC（地方综合）
-https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCChuncheon.kr" tvg-name="春川 MBC（地方综合）" group-title="韩国 · 韩语地方电视",春川 MBC（地方综合）
-https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCDaegu.kr" tvg-name="大邱 MBC（地方综合，480p）" group-title="韩国 · 韩语地方电视",大邱 MBC（地方综合，480p）
-https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCYeosu.kr" tvg-name="丽水 MBC（地方综合）" group-title="韩国 · 韩语地方电视",丽水 MBC（地方综合）
-https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="KBCTV.kr" tvg-name="KBC 光州广播（SBS 地方联播）" group-title="韩国 · 韩语地方电视",KBC 光州广播（SBS 地方联播）
-https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="UBCTV.kr" tvg-name="UBC 蔚山广播（SBS 地方联播）" group-title="韩国 · 韩语地方电视",UBC 蔚山广播（SBS 地方联播）
-https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
-#EXTINF:-1 tvg-id="EBSKids.kr" tvg-name="EBS Kids（韩语少儿，400p）" group-title="韩国 · 韩语少儿",EBS Kids（韩语少儿，400p）
-https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" group-title="北美 · 美国英语",CBS News 24/7
+#EXTINF:-1 tvg-id="BeINSportsXtraUS.us" tvg-name="beIN SPORTS XTRA（美国版）" group-title="美国｜体育",beIN SPORTS XTRA（美国版）
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" group-title="美国｜体育",NBC Sports NOW
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 tvg-id="SportsGridFastUS.us" tvg-name="SportsGrid" group-title="美国｜体育",SportsGrid
+https://sportsgrid-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BeINSportsXTRAenEspanolFastUS.us" tvg-name="BeIN Sports XTRA en Espanol" group-title="美国｜体育",BeIN Sports XTRA en Espanol
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FOXSportsFastUS.us" tvg-name="FOX Sports" group-title="美国｜体育",FOX Sports
+https://amg02855-foxsports-amg02855c1-xumo-us-1755.playouts.now.amagi.tv/Fox-Sports-AmazonNews/playlist.m3u8
+#EXTINF:-1 tvg-id="NBCSportsFastUS.us" tvg-name="NBC Sports" group-title="美国｜体育",NBC Sports
+https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="UFCFastUS.us" tvg-name="UFC" group-title="美国｜体育",UFC
+https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="WorldPokerTourFastUS.us" tvg-name="World Poker Tour" group-title="美国｜体育",World Poker Tour
+https://amg00218-wptenterprisesi-worldpokertour-xumo-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WomensSportsNetworkFastUS.us" tvg-name="Women's Sports Network" group-title="美国｜体育",Women's Sports Network
+https://aegis-cloudfront-1.tubi.video/e974981b-bbcd-42a3-a6c1-6c25e14f10bd/playlist.m3u8
+#EXTINF:-1 tvg-id="MSGSportsZoneFastUS.us" tvg-name="MSG SportsZone" group-title="美国｜体育",MSG SportsZone
+https://d2a31kzot4f8t3.cloudfront.net/v1/amc_msgsportszone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" group-title="美国｜全国新闻",CBS News 24/7
 https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
-#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW（Xumo）" group-title="北美 · 美国英语",NBC News NOW（Xumo）
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW（Xumo）" group-title="美国｜全国新闻",NBC News NOW（Xumo）
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
-#EXTINF:-1 tvg-id="BloombergTVUS.us" tvg-name="Bloomberg TV US（财经）" group-title="北美 · 美国英语",Bloomberg TV US（财经）
-https://bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 tvg-id="ScrippsNews.us" tvg-name="Scripps News" group-title="北美 · 美国英语",Scripps News
+#EXTINF:-1 tvg-id="ScrippsNews.us" tvg-name="Scripps News" group-title="美国｜全国新闻",Scripps News
 https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
-#EXTINF:-1 tvg-id="PBSKids.us" tvg-name="PBS KIDS（儿童节目）" group-title="北美 · 美国英语",PBS KIDS（儿童节目）
-https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 tvg-id="CityNewsToronto.ca" tvg-name="CityNews Toronto" group-title="北美 · 加拿大英语",CityNews Toronto
-https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
-#EXTINF:-1 tvg-id="CityNewsCalgary.ca" tvg-name="CityNews Calgary" group-title="北美 · 加拿大英语",CityNews Calgary
-https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
-#EXTINF:-1 tvg-id="CityNewsVancouver.ca" tvg-name="CityNews Vancouver" group-title="北美 · 加拿大英语",CityNews Vancouver
-https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
-#EXTINF:-1 tvg-id="CreateTV.us" tvg-name="Create TV（烹饪／旅行／手作）" group-title="北美 · 美国英语 · 生活旅行",Create TV（烹饪／旅行／手作）
-https://create.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-id="PTN.us" tvg-name="Pocono Television Network（宾州旅行）" group-title="北美 · 美国英语 · 生活旅行",Pocono Television Network（宾州旅行）
-https://dfoiz3dv1euv7.cloudfront.net/ptnlive-s3/live1.m3u8
-#EXTINF:-1 tvg-id="DocumentaryPlus.us" tvg-name="Documentary+ International（纪录片）" group-title="北美 · 美国英语 · 纪录片",Documentary+ International（纪录片）
-https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="KQEDPlus.us" tvg-name="KQED Plus（公共电视）" group-title="北美 · 美国英语 · 公共电视",KQED Plus（公共电视）
-https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
-#EXTINF:-1 tvg-id="KVIE2.us" tvg-name="KVIE2（公共电视）" group-title="北美 · 美国英语 · 公共电视",KVIE2（公共电视）
-https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
-#EXTINF:-1 tvg-id="HallmarkMoviesMore.us" tvg-name="Hallmark Movies & More" group-title="北美 · 美国英语 · 影视",Hallmark Movies & More
-https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
-#EXTINF:-1 tvg-id="IONPlus.us" tvg-name="ION Plus（英语剧集）" group-title="北美 · 美国英语 · 影视",ION Plus（英语剧集）
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
-#EXTINF:-1 tvg-id="RetroTV.us" tvg-name="Retro TV（经典剧集）" group-title="北美 · 美国英语 · 影视",Retro TV（经典剧集）
-https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
-#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-name="The Wu Tang Collection（功夫片）" group-title="北美 · 美国英语 · 影视",The Wu Tang Collection（功夫片）
-https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
-#EXTINF:-1 tvg-id="CourtTV.us" tvg-name="Court TV（庭审／法治）" group-title="北美 · 美国英语 · 新闻",Court TV（庭审／法治）
+#EXTINF:-1 tvg-id="CourtTV.us" tvg-name="Court TV（庭审／法治）" group-title="美国｜全国新闻",Court TV（庭审／法治）
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
-#EXTINF:-1 tvg-id="FOXWeather.us" tvg-name="FOX Weather" group-title="北美 · 美国英语 · 天气",FOX Weather
+#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live（全国）" group-title="美国｜全国新闻",ABC News Live（全国）
+https://d1fim2jz5ju7n4.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/abcnewsLive/abcnews/variant2.m3u8
+#EXTINF:-1 tvg-id="NewsmaxHaystack.us" tvg-name="Newsmax（Haystack 版）" group-title="美国｜全国新闻",Newsmax（Haystack 版）
+https://d3ut7rvli78ywi.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/NewsmaxLive/hls/live/2020471/Live_1/index.m3u8
+#EXTINF:-1 tvg-id="LiveNOWfromFOX.us" tvg-name="LiveNOW from FOX" group-title="美国｜全国新闻",LiveNOW from FOX
+https://amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv/playlist/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVEnglish.us" tvg-name="NTD English" group-title="美国｜全国新闻",NTD English
+https://amg17596-amg17596c1-ntdtv-worldwide-3276.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-ntdtvworldwide/playlist.m3u8
+#EXTINF:-1 tvg-id="SalemNews.us" tvg-name="Salem News Channel" group-title="美国｜全国新闻",Salem News Channel
+https://amg00732-salemmediagroup-snc-ono-ekp8j.amagi.tv/playlist/amg00732-salemmediagroup-snc-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="TheFirstTV.us" tvg-name="The First TV" group-title="美国｜全国新闻",The First TV
+https://thefirst-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="EstrellaNewsFastUS.us" tvg-name="Estrella News" group-title="美国｜全国新闻",Estrella News
+https://estrellanews-roku.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Newsmax2FastUS.us" tvg-name="Newsmax 2" group-title="美国｜全国新闻",Newsmax 2
+https://amg00217-newsmax-newsmax-rokuus-dur76.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BlackNewsChannelFastUS.us" tvg-name="Black News Channel" group-title="美国｜全国新闻",Black News Channel
+https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CBCNewsFastUS.us" tvg-name="CBC News" group-title="美国｜全国新闻",CBC News
+https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="TelemundoNoticiasAhoraFastUS.us" tvg-name="Telemundo Noticias Ahora" group-title="美国｜全国新闻",Telemundo Noticias Ahora
+https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="USATodayNewsFastUS.us" tvg-name="USA Today News" group-title="美国｜全国新闻",USA Today News
+https://usatodaynews-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Q2NewsBillingsFastUS.us" tvg-name="Q2 News Billings" group-title="美国｜全国新闻",Q2 News Billings
+https://aegis-cloudfront-1.tubi.video/e6096a30-3bca-4157-b9c7-d7aa84d16e9e/playlist.m3u8
+#EXTINF:-1 tvg-id="KQEDPlus.us" tvg-name="KQED Plus（公共电视）" group-title="美国｜公共电视",KQED Plus（公共电视）
+https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
+#EXTINF:-1 tvg-id="KVIE2.us" tvg-name="KVIE2（公共电视）" group-title="美国｜公共电视",KVIE2（公共电视）
+https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
+#EXTINF:-1 tvg-id="FNX.us" tvg-name="FNX First Nations Experience" group-title="美国｜公共电视",FNX First Nations Experience
+https://fnx.lls.pbs.org/index.m3u8
+#EXTINF:-1 tvg-id="WEDQDT4.us" tvg-name="WEDQ-DT4（坦帕 PBS）" group-title="美国｜公共电视",WEDQ-DT4（坦帕 PBS）
+https://wedqdt4.lls.pbs.org/wedqdt4-hls.m3u8
+#EXTINF:-1 tvg-id="GPBKnowledge.us" tvg-name="GPB Knowledge（佐治亚州）" group-title="美国｜公共电视",GPB Knowledge（佐治亚州）
+https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
+#EXTINF:-1 tvg-id="WORLDChannel.us" tvg-name="WORLD Channel" group-title="美国｜公共电视",WORLD Channel
+https://world.lls.pbs.org/index.m3u8
+#EXTINF:-1 tvg-id="PBSMPTBaltimoreMDWMPBFastUS.us" tvg-name="PBS MPT Baltimore MD (WMPB)" group-title="美国｜公共电视",PBS MPT Baltimore MD (WMPB)
+https://2-fss-2.streamhoster.com/pl_138/amlst:201814-1291584/playlist.m3u8
+#EXTINF:-1 tvg-id="PBSNationalEastFastUS.us" tvg-name="PBS National East" group-title="美国｜公共电视",PBS National East
+https://pbs.lls.cdn.pbs.org/est/index.m3u8
+#EXTINF:-1 tvg-id="PBSNationalWestFastUS.us" tvg-name="PBS National West" group-title="美国｜公共电视",PBS National West
+https://pbs.lls.cdn.pbs.org/pst/index.m3u8
+#EXTINF:-1 tvg-id="PBSKids.us" tvg-name="PBS KIDS（儿童节目）" group-title="美国｜动漫少儿",PBS KIDS（儿童节目）
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 tvg-id="BabySharkTVFastUS.us" tvg-name="Baby Shark TV" group-title="美国｜动漫少儿",Baby Shark TV
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MoonbugKidsFastUS.us" tvg-name="Moonbug Kids" group-title="美国｜动漫少儿",Moonbug Kids
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ToonGogglesFastUS.us" tvg-name="Toon Goggles" group-title="美国｜动漫少儿",Toon Goggles
+https://tg-tg-xumo.otteravision.com/tg/tg/tg.m3u8
+#EXTINF:-1 tvg-id="KartoonChannelFastUS.us" tvg-name="Kartoon Channel" group-title="美国｜动漫少儿",Kartoon Channel
+https://aegis-cloudfront-1.tubi.video/ba23a03c-22ff-4a48-ae7e-dd8bf4ee4e29/kc_co.m3u8
+#EXTINF:-1 tvg-id="ANIMExHIDIVEFastUS.us" tvg-name="ANIME x HIDIVE" group-title="美国｜动漫少儿",ANIME x HIDIVE
+https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="Access4PACCommunity.us" tvg-name="Access 4 PAC" group-title="美国｜地方公共电视",Access 4 PAC
+https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="Access19Community.us" tvg-name="Access 19" group-title="美国｜地方公共电视",Access 19
+https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="AccessNashuaCommunity.us" tvg-name="Access Nashua" group-title="美国｜地方公共电视",Access Nashua
+https://livestream.telvue.com/nashuanh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="AccessVisionChannel16Community.us" tvg-name="AccessVision Channel 16" group-title="美国｜地方公共电视",AccessVision Channel 16
+https://livestream.telvue.com/accvision1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="AccessVisionChannel17Community.us" tvg-name="AccessVision Channel 17" group-title="美国｜地方公共电视",AccessVision Channel 17
+https://livestream.telvue.com/accvision2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="AFTVCommunity.us" tvg-name="AFTV" group-title="美国｜地方公共电视",AFTV
+https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BATVEducationalChannelCommunity.us" tvg-name="BATV Educational Channel" group-title="美国｜地方公共电视",BATV Educational Channel
+https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BATVGovernmentChannelCommunity.us" tvg-name="BATV Government Channel" group-title="美国｜地方公共电视",BATV Government Channel
+https://livestream.telvue.com/billerica3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BATVPublicChannelCommunity.us" tvg-name="BATV Public Channel" group-title="美国｜地方公共电视",BATV Public Channel
+https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BerksCommunityTVCommunity.us" tvg-name="Berks Community TV" group-title="美国｜地方公共电视",Berks Community TV
+https://livestream.telvue.com/berkscmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BestofBATVChannelCommunity.us" tvg-name="Best of BATV Channel" group-title="美国｜地方公共电视",Best of BATV Channel
+https://livestream.telvue.com/billerica4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BIGCivicChannelCommunity.us" tvg-name="BIG Civic Channel" group-title="美国｜地方公共电视",BIG Civic Channel
+https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-id="BIGCommunityChannelCommunity.us" tvg-name="BIG Community Channel" group-title="美国｜地方公共电视",BIG Community Channel
+https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="BMCHDTVCommunity.us" tvg-name="BMC-HD TV" group-title="美国｜地方公共电视",BMC-HD TV
+https://livestream.telvue.com/belmontmedia4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="BXArtsCommunity.us" tvg-name="BX Arts" group-title="美国｜地方公共电视",BX Arts
+https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-id="BXCultureCommunity.us" tvg-name="BX Culture" group-title="美国｜地方公共电视",BX Culture
+https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="BXInformCommunity.us" tvg-name="BX Inform" group-title="美国｜地方公共电视",BX Inform
+https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="BXInspireCommunity.us" tvg-name="BX Inspire" group-title="美国｜地方公共电视",BX Inspire
+https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
+#EXTINF:-1 tvg-id="BXOmniCommunity.us" tvg-name="BX Omni" group-title="美国｜地方公共电视",BX Omni
+https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="Channel18GACCommunity.us" tvg-name="Channel 18 GAC" group-title="美国｜地方公共电视",Channel 18 GAC
+https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="CityofMonroeGovernmentChannelCommunity.us" tvg-name="City of Monroe Government Channel" group-title="美国｜地方公共电视",City of Monroe Government Channel
+https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8
+#EXTINF:-1 tvg-id="COStvCommunity.us" tvg-name="COStv" group-title="美国｜地方公共电视",COStv
+https://irctv.cablecast.tv/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="CVTVChannel192Community.us" tvg-name="CVTV Channel 192" group-title="美国｜地方公共电视",CVTV Channel 192
+https://livestream.telvue.com/cvtv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="CVTVChannel194Community.us" tvg-name="CVTV Channel 194" group-title="美国｜地方公共电视",CVTV Channel 194
+https://livestream.telvue.com/cvtv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="DerryTV17Community.us" tvg-name="DerryTV 17" group-title="美国｜地方公共电视",DerryTV 17
+https://livestream.telvue.com/derrynh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="DerryTV23Community.us" tvg-name="DerryTV 23" group-title="美国｜地方公共电视",DerryTV 23
+https://livestream.telvue.com/derrynh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="DetroitChannel10Community.us" tvg-name="Detroit Channel 10" group-title="美国｜地方公共电视",Detroit Channel 10
+https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8
+#EXTINF:-1 tvg-id="DetroitChannel21Community.us" tvg-name="Detroit Channel 21" group-title="美国｜地方公共电视",Detroit Channel 21
+https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="DetroitChannel22Community.us" tvg-name="Detroit Channel 22" group-title="美国｜地方公共电视",Detroit Channel 22
+https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="DetroitChannel68Community.us" tvg-name="Detroit Channel 68" group-title="美国｜地方公共电视",Detroit Channel 68
+https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8
+#EXTINF:-1 tvg-id="HCTVEducationalAccessChannelCommunity.us" tvg-name="HCTV Educational Access Channel" group-title="美国｜地方公共电视",HCTV Educational Access Channel
+https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="HCTVGovernmentChannelCommunity.us" tvg-name="HCTV Government Channel" group-title="美国｜地方公共电视",HCTV Government Channel
+https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-id="HCTVPublicAccessChannelCommunity.us" tvg-name="HCTV Public Access Channel" group-title="美国｜地方公共电视",HCTV Public Access Channel
+https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
+#EXTINF:-1 tvg-id="LGTVCommunity.us" tvg-name="LGTV" group-title="美国｜地方公共电视",LGTV
+https://livestream.telvue.com/lexmedia3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia3/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannelCommunity.us" tvg-name="Monroe Community Media Education Channel" group-title="美国｜地方公共电视",Monroe Community Media Education Channel
+https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8
+#EXTINF:-1 tvg-id="MonroeCommunityMediaPublicAccessChannelCommunity.us" tvg-name="Monroe Community Media Public Access Channel" group-title="美国｜地方公共电视",Monroe Community Media Public Access Channel
+https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8
+#EXTINF:-1 tvg-id="MontgomeryChannelCommunity.us" tvg-name="Montgomery Channel" group-title="美国｜地方公共电视",Montgomery Channel
+https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="MRVTVChannel44Community.us" tvg-name="MRVTV Channel 44" group-title="美国｜地方公共电视",MRVTV Channel 44
+https://livestream.telvue.com/madrivervalleytv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="MRVTVChannel45Community.us" tvg-name="MRVTV Channel 45" group-title="美国｜地方公共电视",MRVTV Channel 45
+https://livestream.telvue.com/madrivervalleytv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NashuaETVChannel22NashuaNHCommunity.us" tvg-name="Nashua ETV Channel 22 Nashua NH" group-title="美国｜地方公共电视",Nashua ETV Channel 22 Nashua NH
+https://livestream.telvue.com/nashuanh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NashuaGTVChannel16NashuaNHCommunity.us" tvg-name="Nashua GTV Channel 16 Nashua NH" group-title="美国｜地方公共电视",Nashua GTV Channel 16 Nashua NH
+https://livestream.telvue.com/nashuanh3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NatickEducationChannelCommunity.us" tvg-name="Natick Education Channel" group-title="美国｜地方公共电视",Natick Education Channel
+https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NatickGovernmentChannelCommunity.us" tvg-name="Natick Government Channel" group-title="美国｜地方公共电视",Natick Government Channel
+https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="NatickPublicAccessChannelCommunity.us" tvg-name="Natick Public Access Channel" group-title="美国｜地方公共电视",Natick Public Access Channel
+https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="PhillyCAMCommunity.us" tvg-name="PhillyCAM" group-title="美国｜地方公共电视",PhillyCAM
+https://livestream.telvue.com/phillycam1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="PHLgovTVCommunity.us" tvg-name="PHLgovTV" group-title="美国｜地方公共电视",PHLgovTV
+https://livestream.telvue.com/ctyphiladelphia1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="RVTVCivicCommunity.us" tvg-name="RVTV Civic" group-title="美国｜地方公共电视",RVTV Civic
+https://livestream.telvue.com/roguevalleycmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="RVTVGrantsPassCommunity.us" tvg-name="RVTV Grants Pass" group-title="美国｜地方公共电视",RVTV Grants Pass
+https://livestream.telvue.com/roguevalleycmttv4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="RVTVPrimeCommunity.us" tvg-name="RVTV Prime" group-title="美国｜地方公共电视",RVTV Prime
+https://livestream.telvue.com/roguevalleycmttv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="RVTVVoicesCommunity.us" tvg-name="RVTV Voices" group-title="美国｜地方公共电视",RVTV Voices
+https://livestream.telvue.com/roguevalleycmttv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TUTVCommunity.us" tvg-name="TUTV" group-title="美国｜地方公共电视",TUTV
+https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="WillametteFallsMediaCenterCommunity.us" tvg-name="Willamette Falls Media Center" group-title="美国｜地方公共电视",Willamette Falls Media Center
+https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="KIRO7News.us" tvg-name="KIRO 7 News（西雅图）" group-title="美国｜地方新闻",KIRO 7 News（西雅图）
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox9Minneapolis.us" tvg-name="FOX 9 News（明尼阿波利斯）" group-title="美国｜地方新闻",FOX 9 News（明尼阿波利斯）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kmsp-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="NBCBayAreaNews.us" tvg-name="NBC Bay Area News（旧金山湾区）" group-title="美国｜地方新闻",NBC Bay Area News（旧金山湾区）
+https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_channelId=88889711a&ads.xumo_ifaType=&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA
+#EXTINF:-1 tvg-id="Fox23Tulsa.us" tvg-name="FOX23 News（塔尔萨）" group-title="美国｜地方新闻",FOX23 News（塔尔萨）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox26Houston.us" tvg-name="FOX 26 News（休斯敦）" group-title="美国｜地方新闻",FOX 26 News（休斯敦）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox10Phoenix.us" tvg-name="FOX 10 News（凤凰城）" group-title="美国｜地方新闻",FOX 10 News（凤凰城）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox7Austin.us" tvg-name="FOX 7 News（奥斯汀）" group-title="美国｜地方新闻",FOX 7 News（奥斯汀）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ktbc-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC5DallasNews.us" tvg-name="NBC 5 News（达拉斯—沃思堡）" group-title="美国｜地方新闻",NBC 5 News（达拉斯—沃思堡）
+https://d368vp0qqzvkid.cloudfront.net/11603/88889706/hls/master.m3u8?ads.xumo_channelId=88889706a&ads.xumo_ifaType=&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL
+#EXTINF:-1 tvg-id="NBC5ChicagoNews.us" tvg-name="NBC 5 News（芝加哥）" group-title="美国｜地方新闻",NBC 5 News（芝加哥）
+https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI
+#EXTINF:-1 tvg-id="NBC10BostonNews.us" tvg-name="NBC 10 News（波士顿）" group-title="美国｜地方新闻",NBC 10 News（波士顿）
+https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a&ads.xumo_ifaType=&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS
+#EXTINF:-1 tvg-id="Fox13Memphis.us" tvg-name="FOX13 News（孟菲斯）" group-title="美国｜地方新闻",FOX13 News（孟菲斯）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="WHIO7News.us" tvg-name="WHIO News Center 7（代顿）" group-title="美国｜地方新闻",WHIO News Center 7（代顿）
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-whiobreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox6Milwaukee.us" tvg-name="FOX 6 News（密尔沃基）" group-title="美国｜地方新闻",FOX 6 News（密尔沃基）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="ActionNewsJax.us" tvg-name="Action News Jax（杰克逊维尔）" group-title="美国｜地方新闻",Action News Jax（杰克逊维尔）
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wjaxbreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC4NewYorkNews.us" tvg-name="NBC 4 News（纽约）" group-title="美国｜地方新闻",NBC 4 News（纽约）
+https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a&ads.xumo_ifaType=&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY
+#EXTINF:-1 tvg-id="WPXI11News.us" tvg-name="WPXI Channel 11 News（匹兹堡）" group-title="美国｜地方新闻",WPXI Channel 11 News（匹兹堡）
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wpxibreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC4WashingtonNews.us" tvg-name="NBC 4 News（华盛顿 DC）" group-title="美国｜地方新闻",NBC 4 News（华盛顿 DC）
+https://d368vp0qqzvkid.cloudfront.net/11603/88889708/hls/master.m3u8?ads.xumo_channelId=88889708a&ads.xumo_ifaType=&ads.xumo_providerId=3830&ads.xumo_providerName=NBCNWAS
+#EXTINF:-1 tvg-id="WSB2AtlantaNews.us" tvg-name="WSB Channel 2 Action News（亚特兰大）" group-title="美国｜地方新闻",WSB Channel 2 Action News（亚特兰大）
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wsbbreakingnews-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="WSOC9CharlotteNews.us" tvg-name="WSOC Channel 9 News（夏洛特）" group-title="美国｜地方新闻",WSOC Channel 9 News（夏洛特）
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wsocbreaking-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="NBCConnecticutNews.us" tvg-name="NBC Connecticut News（康涅狄格）" group-title="美国｜地方新闻",NBC Connecticut News（康涅狄格）
+https://d368vp0qqzvkid.cloudfront.net/11603/88889707/hls/master.m3u8?ads.xumo_channelId=88889707a&ads.xumo_ifaType=&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT
+#EXTINF:-1 tvg-id="CBSNewsBaltimore.us" tvg-name="CBS News Baltimore（巴尔的摩）" group-title="美国｜地方新闻",CBS News Baltimore（巴尔的摩）
+https://dai.google.com/linear/hls/event/TMUt418sQMeu1QtneYJ9ag/master.m3u8
+#EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston（波士顿）" group-title="美国｜地方新闻",CBS News Boston（波士顿）
+https://bostoahhb12d.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-name="CBS News Chicago（芝加哥）" group-title="美国｜地方新闻",CBS News Chicago（芝加哥）
+https://chicad94bd07.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsColorado.us" tvg-name="CBS News Colorado（科罗拉多）" group-title="美国｜地方新闻",CBS News Colorado（科罗拉多）
+https://colorf2fd001.airspace-cdn.cbsivideo.com/index.m3u8
+#EXTINF:-1 tvg-id="CBSNewsDetroit.us" tvg-name="CBS News Detroit（底特律）" group-title="美国｜地方新闻",CBS News Detroit（底特律）
+https://detro3a34841.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsLosAngeles.us" tvg-name="CBS News LosAngeles（洛杉矶）" group-title="美国｜地方新闻",CBS News LosAngeles（洛杉矶）
+https://losandd87138.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsMiami.us" tvg-name="CBS News Miami（迈阿密）" group-title="美国｜地方新闻",CBS News Miami（迈阿密）
+https://dai.google.com/linear/hls/event/_yODrBHESGSzPe3dqW4gGg/master.m3u8
+#EXTINF:-1 tvg-id="CBSNewsMinnesota.us" tvg-name="CBS News Minnesota（明尼苏达）" group-title="美国｜地方新闻",CBS News Minnesota（明尼苏达）
+https://minne3h5cdh7.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News NewYork（纽约）" group-title="美国｜地方新闻",CBS News NewYork（纽约）
+https://newyo9h67ea3.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsPhiladelphia.us" tvg-name="CBS News Philadelphia（费城）" group-title="美国｜地方新闻",CBS News Philadelphia（费城）
+https://phila5bcfb03.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsPittsburgh.us" tvg-name="CBS News Pittsburgh（匹兹堡）" group-title="美国｜地方新闻",CBS News Pittsburgh（匹兹堡）
+https://pittsda654d7.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsSacramento.us" tvg-name="CBS News Sacramento（萨克拉门托）" group-title="美国｜地方新闻",CBS News Sacramento（萨克拉门托）
+https://dai.google.com/linear/hls/event/e7mp4YVGS7O_e7rqRNjKow/master.m3u8
+#EXTINF:-1 tvg-id="CBSNewsBayArea.us" tvg-name="CBS News BayArea（旧金山湾区）" group-title="美国｜地方新闻",CBS News BayArea（旧金山湾区）
+https://baya0f96heg.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="CBSNewsTexas.us" tvg-name="CBS News Texas（达拉斯—沃思堡）" group-title="美国｜地方新闻",CBS News Texas（达拉斯—沃思堡）
+https://texas50816cg.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+#EXTINF:-1 tvg-id="ABC9TucsonAZKGUNFastUS.us" tvg-name="ABC 9 Tucson AZ (KGUN)" group-title="美国｜地方新闻",ABC 9 Tucson AZ (KGUN)
+https://aegis-cloudfront-1.tubi.video/a53514a7-f2aa-4d34-802e-c2b5594fc0d7/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC23BakersfieldCAKEROFastUS.us" tvg-name="ABC 23 Bakersfield CA (KERO)" group-title="美国｜地方新闻",ABC 23 Bakersfield CA (KERO)
+https://aegis-cloudfront-1.tubi.video/69c4e4f9-84fa-43eb-b38e-6d1f9464ca73/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC27TallahasseeFLWTXLFastUS.us" tvg-name="ABC 27 Tallahassee FL (WTXL)" group-title="美国｜地方新闻",ABC 27 Tallahassee FL (WTXL)
+https://aegis-cloudfront-1.tubi.video/e739361e-fa12-4cac-92f3-e0dbf332cd88/playlist.m3u8
+#EXTINF:-1 tvg-id="CBS6RichmondVAWTVRFastUS.us" tvg-name="CBS 6 Richmond VA (WTVR)" group-title="美国｜地方新闻",CBS 6 Richmond VA (WTVR)
+https://aegis-cloudfront-1.tubi.video/d8fc1d6c-fd55-45c8-973b-b7327ee1a6e0/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC4MilwaukeeWIWTMJFastUS.us" tvg-name="NBC 4 Milwaukee WI (WTMJ)" group-title="美国｜地方新闻",NBC 4 Milwaukee WI (WTMJ)
+https://aegis-cloudfront-1.tubi.video/d4d923f2-17de-4371-b86d-43490499bcdb/playlist.m3u8
+#EXTINF:-1 tvg-id="WAPAFastUS.us" tvg-name="WAPA+" group-title="美国｜地方新闻",WAPA+
+https://d15svg0m77868y.cloudfront.net/v1/hemisphere_wapaplus_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="WMPTDT2PBSCreateFastUS.us" tvg-name="WMPT-DT2 (PBS Create)" group-title="美国｜地方新闻",WMPT-DT2 (PBS Create)
+https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8
+#EXTINF:-1 tvg-id="FOXWeather.us" tvg-name="FOX Weather" group-title="美国｜天气交通",FOX Weather
 https://247wlive.foxweather.com/stream/index.m3u8
-#EXTINF:-1 tvg-id="WeatherNation.us" tvg-name="WeatherNation" group-title="北美 · 美国英语 · 天气",WeatherNation
+#EXTINF:-1 tvg-id="WeatherNation.us" tvg-name="WeatherNation" group-title="美国｜天气交通",WeatherNation
 https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
-#EXTINF:-1 tvg-id="GustoTV.ca" tvg-name="Gusto TV（美食）" group-title="北美 · 加拿大英语 · 生活",Gusto TV（美食）
-https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8
-#EXTINF:-1 tvg-id="BloombergTVPlus.us" tvg-name="Bloomberg TV+（财经，4K HEVC）" group-title="北美 · 美国英语 · 4K",Bloomberg TV+（财经，4K HEVC）
+#EXTINF:-1 tvg-id="ABC11Weather.us" tvg-name="ABC11 WTVD（罗利—达勒姆天气窗口）" group-title="美国｜天气交通",ABC11 WTVD（罗利—达勒姆天气窗口）
+https://d3uxwi1y5w3gdc.cloudfront.net/out/v1/2343f4a484734f7389a0df69653ecf59/ADHOC-WTVD-02-cmaf-manifest/ADHOC-WTVD-02-index.m3u8
+#EXTINF:-1 tvg-id="ABC13HoustonWeather.us" tvg-name="ABC13 KTRK（休斯敦交通窗口）" group-title="美国｜天气交通",ABC13 KTRK（休斯敦交通窗口）
+https://d1vl9tp8xqmy48.cloudfront.net/out/v1/31268545ebea4ba99158e1348f1f4a2d/ADHOC-KTRK-02-cmaf-manifest/ADHOC-KTRK-02-index.m3u8
+#EXTINF:-1 tvg-id="6ABCPhiladelphiaWeather.us" tvg-name="6abc WPVI（费城天气窗口）" group-title="美国｜天气交通",6abc WPVI（费城天气窗口）
+https://d1i339xboizr30.cloudfront.net/out/v1/ada84b03daf348f4896a39ac2a9f829d/ADHOC-WPVI-02-cmaf-manifest/ADHOC-WPVI-02-index.m3u8
+#EXTINF:-1 tvg-id="ABC7ChicagoWeather.us" tvg-name="ABC7 WLS（芝加哥天气窗口）" group-title="美国｜天气交通",ABC7 WLS（芝加哥天气窗口）
+https://d1qf2trh7gg8ho.cloudfront.net/out/v1/a111463ca8b84ca682914801b14b7389/ADHOC-WLS-01-cmaf-manifest/ADHOC-WLS-01-index.m3u8
+#EXTINF:-1 tvg-id="ABC7NewYorkLoop.us" tvg-name="ABC7 WABC（纽约 THE LOOP）" group-title="美国｜天气交通",ABC7 WABC（纽约 THE LOOP）
+https://d3ip9j8kiqtf8w.cloudfront.net/out/v1/9adf1cf1816e45b2a90e98e6cf436fa8/ADHOC-WABC-02-cmaf-manifest/ADHOC-WABC-02-index.m3u8
+#EXTINF:-1 tvg-id="ABC7BayAreaWeather.us" tvg-name="ABC7 KGO（旧金山天气窗口）" group-title="美国｜天气交通",ABC7 KGO（旧金山天气窗口）
+https://d3ms04qqsu729q.cloudfront.net/out/v1/f4aaf8882d7d4d24a6fbb211a51accdf/ADHOC-KGO-02-cmaf-manifest/ADHOC-KGO-02-index.m3u8
+#EXTINF:-1 tvg-id="AccuWeatherNowFastUS.us" tvg-name="AccuWeather Now" group-title="美国｜天气交通",AccuWeather Now
+https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-name="American Ninja Warrior" group-title="美国｜娱乐综艺",American Ninja Warrior
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993042/hls/master.m3u8?ads.afid=405342864&ads.asnw=169843&ads.channelId=99993042&ads.csid=lgchannels_us_nbcuamericanninjawarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99993042&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
+#EXTINF:-1 tvg-id="SNLVault.us" tvg-name="SNL Vault" group-title="美国｜娱乐综艺",SNL Vault
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993017/hls/master.m3u8?ads.xumo_channelId=99993017
+#EXTINF:-1 tvg-id="AMCAbsoluteRealityFastUS.us" tvg-name="AMC Absolute Reality" group-title="美国｜娱乐综艺",AMC Absolute Reality
+https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AllWeddingsWeTVFastUS.us" tvg-name="All Weddings We TV" group-title="美国｜娱乐综艺",All Weddings We TV
+https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ComedyDynamicsFastUS.us" tvg-name="Comedy Dynamics" group-title="美国｜娱乐综艺",Comedy Dynamics
+https://linear-903.frequency.stream/dist/xumo/903/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="NBCComedyVaultFastUS.us" tvg-name="NBC Comedy Vault" group-title="美国｜娱乐综艺",NBC Comedy Vault
+https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="AFVFastUS.us" tvg-name="AFV" group-title="美国｜娱乐综艺",AFV
+https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="GameShowCentralFastUS.us" tvg-name="Game Show Central" group-title="美国｜娱乐综艺",Game Show Central
+https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="DiyaTV.us" tvg-name="Diya TV（美国南亚裔综合）" group-title="美国｜影视娱乐",Diya TV（美国南亚裔综合）
+https://stream.diyatvinc.com/diya.m3u8
+#EXTINF:-1 tvg-id="ThisOldHouseFastUS.us" tvg-name="This Old House" group-title="美国｜文化生活",This Old House
+https://thisoldhouse-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AmericasTestKitchenFastUS.us" tvg-name="America's Test Kitchen" group-title="美国｜文化生活",America's Test Kitchen
+https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DesignatedSurvivorFastUS.us" tvg-name="Designated Survivor" group-title="美国｜文化生活",Designated Survivor
+https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GardeningwithMontyDonFastUS.us" tvg-name="Gardening with Monty Don" group-title="美国｜文化生活",Gardening with Monty Don
+https://all3media-gardening-with-monty-don-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HomefulFastUS.us" tvg-name="Homeful" group-title="美国｜文化生活",Homeful
+https://amg00090-blueantllc-homefull-xumo-rn9cd.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LittleHouseonthePrairieFastUS.us" tvg-name="Little House on the Prairie" group-title="美国｜文化生活",Little House on the Prairie
+https://xumo-xumoent-vc-121-ghge7.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="RealHousewivesVaultFastUS.us" tvg-name="Real Housewives Vault" group-title="美国｜文化生活",Real Housewives Vault
+https://xumo-xumoent-vc-123-8gq0q.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="ShopLCFastUS.us" tvg-name="Shop LC" group-title="美国｜文化生活",Shop LC
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+#EXTINF:-1 tvg-id="TheDesignNetworkFastUS.us" tvg-name="The Design Network" group-title="美国｜文化生活",The Design Network
+https://amg00441-amg00441c1-xumo-us-5144.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TopChefVaultFastUS.us" tvg-name="Top Chef Vault" group-title="美国｜文化生活",Top Chef Vault
+https://xumo-xumoent-vc-116-hrcw0.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="AtHomewithFamilyHandymanFastUS.us" tvg-name="At Home with Family Handyman" group-title="美国｜文化生活",At Home with Family Handyman
+https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="HomeMadeNationFastUS.us" tvg-name="Home.Made.Nation" group-title="美国｜文化生活",Home.Made.Nation
+https://d1kgo9l74vimu0.cloudfront.net/v1/aenetworks_ae_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TinyHouseNationFastUS.us" tvg-name="Tiny House Nation" group-title="美国｜文化生活",Tiny House Nation
+https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="CreateTV.us" tvg-name="Create TV（烹饪／旅行／手作）" group-title="美国｜旅游纪录片",Create TV（烹饪／旅行／手作）
+https://create.lls.pbs.org/index.m3u8
+#EXTINF:-1 tvg-id="PTN.us" tvg-name="Pocono Television Network（宾州旅行）" group-title="美国｜旅游纪录片",Pocono Television Network（宾州旅行）
+https://dfoiz3dv1euv7.cloudfront.net/ptnlive-s3/live1.m3u8
+#EXTINF:-1 tvg-id="DocumentaryPlus.us" tvg-name="Documentary+（美国版）" group-title="美国｜旅游纪录片",Documentary+（美国版）
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergOriginals.us" tvg-name="Bloomberg Originals" group-title="美国｜旅游纪录片",Bloomberg Originals
+https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="AntiquesRoadshowUKFastUS.us" tvg-name="Antiques Roadshow UK" group-title="美国｜旅游纪录片",Antiques Roadshow UK
+https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HistoryHitFastUS.us" tvg-name="History Hit" group-title="美国｜旅游纪录片",History Hit
+https://lds-timeline-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AntiquesRoadshowPBSFastUS.us" tvg-name="Antiques Roadshow PBS" group-title="美国｜旅游纪录片",Antiques Roadshow PBS
+https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OutdoorAmericaFastUS.us" tvg-name="Outdoor America" group-title="美国｜旅游纪录片",Outdoor America
+https://linear-600.frequency.stream/dist/xumo/600/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="TastemadeTravelFastUS.us" tvg-name="Tastemade Travel" group-title="美国｜旅游纪录片",Tastemade Travel
+https://tm-tmtar-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AntiquesRoadTripFastUS.us" tvg-name="Antiques Road Trip" group-title="美国｜旅游纪录片",Antiques Road Trip
+https://aegis-cloudfront-1.tubi.video/b42ac280-5300-4db0-8a63-2ec2e52c5b5c/playlist.m3u8
+#EXTINF:-1 tvg-id="TrueHistoryChannelFastUS.us" tvg-name="True History Channel" group-title="美国｜旅游纪录片",True History Channel
+https://linear-188.frequency.stream/dist/xumo/188/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="AloneByHistoryFastUS.us" tvg-name="Alone By History" group-title="美国｜旅游纪录片",Alone By History
+https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="AncientAliensFastUS.us" tvg-name="Ancient Aliens" group-title="美国｜旅游纪录片",Ancient Aliens
+https://pb-pp8kvdgef1gx5.akamaized.net/v1/ae_networks_ancientaliens_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="ModernMarvelsPresentedbyHistoryFastUS.us" tvg-name="Modern Marvels Presented by History" group-title="美国｜旅游纪录片",Modern Marvels Presented by History
+https://pb-m89wlp8flmjzf.akamaized.net/v1/aenetworks_modernmarvels_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="XtremeOutdoorPresentedbyHISTORYFastUS.us" tvg-name="Xtreme Outdoor Presented by HISTORY" group-title="美国｜旅游纪录片",Xtreme Outdoor Presented by HISTORY
+https://dxagbr7yc4m1d.cloudfront.net/v1/aenetworks_skills_thrills_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="HallmarkMoviesMore.us" tvg-name="Hallmark Movies & More" group-title="美国｜电影电视剧",Hallmark Movies & More
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 tvg-id="IONPlus.us" tvg-name="ION Plus（英语剧集）" group-title="美国｜电影电视剧",ION Plus（英语剧集）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
+#EXTINF:-1 tvg-id="RetroTV.us" tvg-name="Retro TV（经典剧集）" group-title="美国｜电影电视剧",Retro TV（经典剧集）
+https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
+#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-name="The Wu Tang Collection（功夫片）" group-title="美国｜电影电视剧",The Wu Tang Collection（功夫片）
+https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
+#EXTINF:-1 tvg-id="BounceXL.us" tvg-name="Bounce XL" group-title="美国｜电影电视剧",Bounce XL
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8
+#EXTINF:-1 tvg-id="Dateline247.us" tvg-name="Dateline 24/7" group-title="美国｜电影电视剧",Dateline 24/7
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993007/hls/master.m3u8?ads.xumo_channelId=99993007
+#EXTINF:-1 tvg-id="GritXtra.us" tvg-name="Grit Xtra" group-title="美国｜电影电视剧",Grit Xtra
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-gritxtra-tablo/playlist.m3u8
+#EXTINF:-1 tvg-id="ScaresByShudder.us" tvg-name="Scares by Shudder" group-title="美国｜电影电视剧",Scares by Shudder
+https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?ads.xumo_channelId=99951349
+#EXTINF:-1 tvg-id="IONMystery.us" tvg-name="ION Mystery（Tablo）" group-title="美国｜电影电视剧",ION Mystery（Tablo）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8
+#EXTINF:-1 tvg-id="BaywatchFastUS.us" tvg-name="Baywatch" group-title="美国｜电影电视剧",Baywatch
+https://amg00145-buzzr-bigballs-baywatch-rokuus-qq7iy.amagi.tv/playlist/amg00145-buzzr-bigballs-baywatch-rokuus/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCDoctorWhoClassicFastUS.us" tvg-name="BBC Doctor Who Classic" group-title="美国｜电影电视剧",BBC Doctor Who Classic
+https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CircleFastUS.us" tvg-name="Circle" group-title="美国｜电影电视剧",Circle
+https://circle-roku.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="EstrellaTVEastFastUS.us" tvg-name="Estrella TV East" group-title="美国｜电影电视剧",Estrella TV East
+https://estrellatv-roku.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ImpossibleQuizShowFastUS.us" tvg-name="Impossible Quiz Show" group-title="美国｜电影电视剧",Impossible Quiz Show
+https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MaverickBlackCinemaFastUS.us" tvg-name="Maverick Black Cinema" group-title="美国｜电影电视剧",Maverick Black Cinema
+https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MidsomerMurdersFastUS.us" tvg-name="Midsomer Murders" group-title="美国｜电影电视剧",Midsomer Murders
+https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OANPlusFastUS.us" tvg-name="OAN Plus" group-title="美国｜电影电视剧",OAN Plus
+https://oneamericanews-roku-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12InsiderFastUS.us" tvg-name="Pac 12 Insider" group-title="美国｜电影电视剧",Pac 12 Insider
+https://pac12-roku-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RCNMasFastUS.us" tvg-name="RCN Mas" group-title="美国｜电影电视剧",RCN Mas
+https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SparkTVFastUS.us" tvg-name="Spark TV" group-title="美国｜电影电视剧",Spark TV
+https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperSimpleSongsFastUS.us" tvg-name="Super Simple Songs" group-title="美国｜电影电视剧",Super Simple Songs
+https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SupermarketSweepFastUS.us" tvg-name="Supermarket Sweep" group-title="美国｜电影电视剧",Supermarket Sweep
+https://amg00145-buzzr-bigballs-supermarket-rokuus-iqx8g.amagi.tv/playlist/amg00145-buzzr-bigballs-supermarket-rokuus/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePriceIsRightTheBarkerEraFastUS.us" tvg-name="The Price Is Right: The Barker Era" group-title="美国｜电影电视剧",The Price Is Right: The Barker Era
+https://amg00145-buzzr-bigballs-tpir-8min-rokuus-otcre.amagi.tv/playlist/amg00145-buzzr-bigballs-tpir-8min-rokuus/playlist.m3u8
+#EXTINF:-1 tvg-id="HardKnocksFastUS.us" tvg-name="Hard Knocks" group-title="美国｜电影电视剧",Hard Knocks
+https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
+#EXTINF:-1 tvg-id="HiYAHFastUS.us" tvg-name="Hi-YAH!" group-title="美国｜电影电视剧",Hi-YAH!
+https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RCNMsFastUS.us" tvg-name="RCN Más" group-title="美国｜电影电视剧",RCN Más
+https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="USATodayFastUS.us" tvg-name="USA Today" group-title="美国｜电影电视剧",USA Today
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
+#EXTINF:-1 tvg-id="WonderFastUS.us" tvg-name="Wonder" group-title="美国｜电影电视剧",Wonder
+https://lds-wonder-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlfredHitchcockPresentsFastUS.us" tvg-name="Alfred Hitchcock Presents" group-title="美国｜电影电视剧",Alfred Hitchcock Presents
+https://xumo-xumoent-ch825-ku23q.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="AlienNationFastUS.us" tvg-name="Alien Nation" group-title="美国｜电影电视剧",Alien Nation
+https://linear-888.frequency.stream/dist/xumo/888/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="BackstageFastUS.us" tvg-name="Backstage" group-title="美国｜电影电视剧",Backstage
+https://fuse-backstage-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCImpossibleFastUS.us" tvg-name="BBC Impossible" group-title="美国｜电影电视剧",BBC Impossible
+https://bbc-impossible-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCTopGearFastUS.us" tvg-name="BBC Top Gear" group-title="美国｜电影电视剧",BBC Top Gear
+https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/playlist.m3u8
+#EXTINF:-1 tvg-id="Big12StudiosFastUS.us" tvg-name="Big 12 Studios" group-title="美国｜电影电视剧",Big 12 Studios
+https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BravoVaultFastUS.us" tvg-name="Bravo Vault" group-title="美国｜电影电视剧",Bravo Vault
+https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="CelebrityNameGameFastUS.us" tvg-name="Celebrity Name Game" group-title="美国｜电影电视剧",Celebrity Name Game
+https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
+#EXTINF:-1 tvg-id="CooksCountryChannelFastUS.us" tvg-name="Cook's Country Channel" group-title="美国｜电影电视剧",Cook's Country Channel
+https://amg01420-amg01420c5-xumo-us-3817.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CraftsyTVFastUS.us" tvg-name="CraftsyTV" group-title="美国｜电影电视剧",CraftsyTV
+https://linear-492.frequency.stream/dist/xumo/492/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="DoctorWhoClassicFastUS.us" tvg-name="Doctor Who Classic" group-title="美国｜电影电视剧",Doctor Who Classic
+https://bbc-classicdrwho-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DogWhispererwithCesarMillanFastUS.us" tvg-name="Dog Whisperer with Cesar Millan" group-title="美国｜电影电视剧",Dog Whisperer with Cesar Millan
+https://amg01201-cinedigm-amg01201c30-xumo-us-2277.playouts.now.amagi.tv/cinedigm-dogwhisperer-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="DoveChannelFastUS.us" tvg-name="Dove Channel" group-title="美国｜电影电视剧",Dove Channel
+https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="EbonyTVbyLionsgateFastUS.us" tvg-name="Ebony TV by Lionsgate" group-title="美国｜电影电视剧",Ebony TV by Lionsgate
+https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8
+#EXTINF:-1 tvg-id="EstrellaTVFastUS.us" tvg-name="Estrella TV" group-title="美国｜电影电视剧",Estrella TV
+https://estrellatv-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FamilyFeudClassicFastUS.us" tvg-name="Family Feud Classic" group-title="美国｜电影电视剧",Family Feud Classic
+https://amg00145-amg00145c3-xumo-us-3802.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmexXumoFastUS.us" tvg-name="Filmex (Xumo)" group-title="美国｜电影电视剧",Filmex (Xumo)
+https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmexClsicoFastUS.us" tvg-name="Filmex Clásico" group-title="美国｜电影电视剧",Filmex Clásico
+https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GustoTVFastUS.us" tvg-name="GustoTV" group-title="美国｜电影电视剧",GustoTV
+https://gusto-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="JewishLifeTelevisionFastUS.us" tvg-name="Jewish Life Television" group-title="美国｜电影电视剧",Jewish Life Television
+https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8
+#EXTINF:-1 tvg-id="JoelOsteenNetworkFastUS.us" tvg-name="Joel Osteen Network" group-title="美国｜电影电视剧",Joel Osteen Network
+https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="JTVJewelryLoveFastUS.us" tvg-name="JTV Jewelry Love" group-title="美国｜电影电视剧",JTV Jewelry Love
+https://jewelrytv-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LassieFastUS.us" tvg-name="Lassie" group-title="美国｜电影电视剧",Lassie
+https://xumo-xumoent-ch833-p47sj.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="LatinoVibesFastUS.us" tvg-name="Latino Vibes" group-title="美国｜电影电视剧",Latino Vibes
+https://amg00375-fusemedia-latinovibes-xumo-qyjhw.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LeaveIttoBeaverFastUS.us" tvg-name="Leave It to Beaver" group-title="美国｜电影电视剧",Leave It to Beaver
+https://xumo-xumoent-ch826-z0h0h.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="MillionDollarListingVaultFastUS.us" tvg-name="Million Dollar Listing Vault" group-title="美国｜电影电视剧",Million Dollar Listing Vault
+https://xumo-xumoent-ch838-coy7x.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="MotorvisionFastUS.us" tvg-name="Motorvision" group-title="美国｜电影电视剧",Motorvision
+https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
+#EXTINF:-1 tvg-id="MovieSphereFastUS.us" tvg-name="MovieSphere" group-title="美国｜电影电视剧",MovieSphere
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MurderSheWroteFastUS.us" tvg-name="Murder She Wrote" group-title="美国｜电影电视剧",Murder She Wrote
+https://xumo-xumoent-vc-119-t7wx7.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="NashBridgesChannelFastUS.us" tvg-name="Nash Bridges Channel" group-title="美国｜电影电视剧",Nash Bridges Channel
+https://amg00353-amg00353c35-xumo-us-3804.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NinjaKidzTVFastUS.us" tvg-name="Ninja Kidz TV" group-title="美国｜电影电视剧",Ninja Kidz TV
+https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OuterSphereFastUS.us" tvg-name="OuterSphere" group-title="美国｜电影电视剧",OuterSphere
+https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-xumo/playlist.m3u8
+#EXTINF:-1 tvg-id="PortlandiaFastUS.us" tvg-name="Portlandia" group-title="美国｜电影电视剧",Portlandia
+https://amc-portlandia-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PropertyRenoFastUS.us" tvg-name="Property & Reno" group-title="美国｜电影电视剧",Property & Reno
+https://linear-476.frequency.stream/dist/xumo/476/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="PursuitUpFastUS.us" tvg-name="PursuitUp" group-title="美国｜电影电视剧",PursuitUp
+https://linear-205.frequency.stream/dist/xumo/205/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="RealDisasterChannelFastUS.us" tvg-name="Real Disaster Channel" group-title="美国｜电影电视剧",Real Disaster Channel
+https://linear-475.frequency.stream/dist/xumo/475/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="ReelzFamousInfamousFastUS.us" tvg-name="Reelz Famous & Infamous" group-title="美国｜电影电视剧",Reelz Famous & Infamous
+https://linear-190.frequency.stream/dist/xumo/190/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="ReutersNowFastUS.us" tvg-name="Reuters Now" group-title="美国｜电影电视剧",Reuters Now
+https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="RigTVFastUS.us" tvg-name="Rig TV" group-title="美国｜电影电视剧",Rig TV
+https://buzzr-rigtv-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SavedbytheBellFastUS.us" tvg-name="Saved by the Bell" group-title="美国｜电影电视剧",Saved by the Bell
+https://xumo-xumoent-vc-111-0pd1g.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="StoriesbyAMCFastUS.us" tvg-name="Stories by AMC" group-title="美国｜电影电视剧",Stories by AMC
+https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeagueFastUS.us" tvg-name="Strongman Champions League" group-title="美国｜电影电视剧",Strongman Champions League
+https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SwerveCombatFastUS.us" tvg-name="Swerve Combat" group-title="美国｜电影电视剧",Swerve Combat
+https://linear-253.frequency.stream/dist/xumo/253/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="TastemadeenEspanolFastUS.us" tvg-name="Tastemade en Espanol" group-title="美国｜电影电视剧",Tastemade en Espanol
+https://tastemadees16us-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TelemundoAccionFastUS.us" tvg-name="Telemundo Accion" group-title="美国｜电影电视剧",Telemundo Accion
+https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="TelemundoRomanceFastUS.us" tvg-name="Telemundo Romance" group-title="美国｜电影电视剧",Telemundo Romance
+https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="TheConnersFastUS.us" tvg-name="The Conners" group-title="美国｜电影电视剧",The Conners
+https://amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheJamieOliverChannelFastUS.us" tvg-name="The Jamie Oliver Channel" group-title="美国｜电影电视剧",The Jamie Oliver Channel
+https://jamieoliver-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheLoneRangerFastUS.us" tvg-name="The Lone Ranger" group-title="美国｜电影电视剧",The Lone Ranger
+https://xumo-xumoent-ch829-wojlf.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="TribecaChannelFastUS.us" tvg-name="Tribeca Channel" group-title="美国｜电影电视剧",Tribeca Channel
+https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVOneCrimeJusticeFastUS.us" tvg-name="TV One Crime & Justice" group-title="美国｜电影电视剧",TV One Crime & Justice
+https://linear-593.frequency.stream/dist/xumo/593/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="UniversalActionFastUS.us" tvg-name="Universal Action" group-title="美国｜电影电视剧",Universal Action
+https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="UniversalCrimeFastUS.us" tvg-name="Universal Crime" group-title="美国｜电影电视剧",Universal Crime
+https://xumo-xumoent-vc-107-xmuvk.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="UniversalMonstersFastUS.us" tvg-name="Universal Monsters" group-title="美国｜电影电视剧",Universal Monsters
+https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="UniversalWesternsFastUS.us" tvg-name="Universal Westerns" group-title="美国｜电影电视剧",Universal Westerns
+https://xumo-xumoent-ch834-iwtka.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="WaypointTVFastUS.us" tvg-name="WaypointTV" group-title="美国｜电影电视剧",WaypointTV
+https://amg00381-waypointcommuni-waypointtv-xumo-syiru.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ACCDNFastUS.us" tvg-name="ACCDN" group-title="美国｜电影电视剧",ACCDN
+https://aegis-cloudfront-1.tubi.video/a1e671ae-d1c2-4e39-99c7-889e83056fd2/playlist.m3u8
+#EXTINF:-1 tvg-id="AlienNationbyDUSTFastUS.us" tvg-name="Alien Nation by DUST" group-title="美国｜电影电视剧",Alien Nation by DUST
+https://aegis-cloudfront-1.tubi.video/baa32c24-e707-4bf8-9f81-d26eb6baa3dc/playlist.m3u8
+#EXTINF:-1 tvg-id="BritBoxMysteriesFastUS.us" tvg-name="BritBox Mysteries" group-title="美国｜电影电视剧",BritBox Mysteries
+https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8
+#EXTINF:-1 tvg-id="CineEstrellaFastUS.us" tvg-name="Cine Estrella" group-title="美国｜电影电视剧",Cine Estrella
+https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlist.m3u8
+#EXTINF:-1 tvg-id="ColdCaseFilesFastUS.us" tvg-name="Cold Case Files" group-title="美国｜电影电视剧",Cold Case Files
+https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8
+#EXTINF:-1 tvg-id="DaznRingsideFastUS.us" tvg-name="Dazn Ringside" group-title="美国｜电影电视剧",Dazn Ringside
+https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
+#EXTINF:-1 tvg-id="DogtheBountyHunterFastUS.us" tvg-name="Dog the Bounty Hunter" group-title="美国｜电影电视剧",Dog the Bounty Hunter
+https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8
+#EXTINF:-1 tvg-id="DuckDynastyFastUS.us" tvg-name="Duck Dynasty" group-title="美国｜电影电视剧",Duck Dynasty
+https://aegis-cloudfront-1.tubi.video/ae3cd8ce-3c41-452b-92a0-78fdb3c5b855/playlist.m3u8
+#EXTINF:-1 tvg-id="EstrellaGamesFastUS.us" tvg-name="Estrella Games" group-title="美国｜电影电视剧",Estrella Games
+https://aegis-cloudfront-1.tubi.video/f28725de-4a81-4382-a86d-fac1d93b0d60/playlist.m3u8
+#EXTINF:-1 tvg-id="HagertyFastUS.us" tvg-name="Hagerty" group-title="美国｜电影电视剧",Hagerty
+https://aegis-cloudfront-1.tubi.video/1d7878db-0fc9-45fc-afb4-1355e66738ac/playlist.m3u8
+#EXTINF:-1 tvg-id="HauntTVFastUS.us" tvg-name="Haunt TV" group-title="美国｜电影电视剧",Haunt TV
+https://aegis-cloudfront-1.tubi.video/69da419c-6bb2-473f-98c3-246153fc909b/playlist.m3u8
+#EXTINF:-1 tvg-id="HerSphereFastUS.us" tvg-name="Her Sphere" group-title="美国｜电影电视剧",Her Sphere
+https://aegis-cloudfront-1.tubi.video/804f9e76-e98c-41fa-8d75-5986879e2168/playlist.m3u8
+#EXTINF:-1 tvg-id="HorrorbyALTERFastUS.us" tvg-name="Horror by ALTER" group-title="美国｜电影电视剧",Horror by ALTER
+https://aegis-cloudfront-1.tubi.video/acac036c-181a-413a-a102-cd294c83320d/playlist.m3u8
+#EXTINF:-1 tvg-id="MrBeastFastUS.us" tvg-name="Mr. Beast" group-title="美国｜电影电视剧",Mr. Beast
+https://aegis-cloudfront-1.tubi.video/cf8b86e9-932a-4454-99c5-32169b6a330f/playlist.m3u8
+#EXTINF:-1 tvg-id="NascarFastUS.us" tvg-name="Nascar" group-title="美国｜电影电视剧",Nascar
+https://aegis-cloudfront-1.tubi.video/a8586229-0ea0-4eb4-bb23-09674c2a94d3/playlist.m3u8
+#EXTINF:-1 tvg-id="NHLNetworkFastUS.us" tvg-name="NHL Network" group-title="美国｜电影电视剧",NHL Network
+https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8
+#EXTINF:-1 tvg-id="SilentWitnessandNewTricksFastUS.us" tvg-name="Silent Witness and New Tricks" group-title="美国｜电影电视剧",Silent Witness and New Tricks
+https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8
+#EXTINF:-1 tvg-id="TheJackHannaChannelFastUS.us" tvg-name="The Jack Hanna Channel" group-title="美国｜电影电视剧",The Jack Hanna Channel
+https://aegis-cloudfront-1.tubi.video/cb66e7f1-039e-4e9d-82d9-0e2032e6803e/playlist.m3u8
+#EXTINF:-1 tvg-id="TodoCineFastUS.us" tvg-name="Todo Cine" group-title="美国｜电影电视剧",Todo Cine
+https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8
+#EXTINF:-1 tvg-id="TopGearFastUS.us" tvg-name="Top Gear" group-title="美国｜电影电视剧",Top Gear
+https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8
+#EXTINF:-1 tvg-id="TotalCrimeFastUS.us" tvg-name="Total Crime" group-title="美国｜电影电视剧",Total Crime
+https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8
+#EXTINF:-1 tvg-id="BratTVFastUS.us" tvg-name="Brat TV" group-title="美国｜电影电视剧",Brat TV
+https://brat-samsung-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="OvertimeFastUS.us" tvg-name="Overtime" group-title="美国｜电影电视剧",Overtime
+https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8
+#EXTINF:-1 tvg-id="StadiumFastUS.us" tvg-name="Stadium" group-title="美国｜电影电视剧",Stadium
+https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="ChoppertownFastUS.us" tvg-name="Choppertown" group-title="美国｜电影电视剧",Choppertown
+https://linear-11.frequency.stream/dist/plex/11/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="FamilyFeudFastUS.us" tvg-name="Family Feud" group-title="美国｜电影电视剧",Family Feud
+https://aegis-cloudfront-1.tubi.video/e1638fe1-8df0-470a-9fa9-b515ca7ca18e/master.m3u8
+#EXTINF:-1 tvg-id="UntoldStoriesoftheERFastUS.us" tvg-name="Untold Stories of the E.R." group-title="美国｜电影电视剧",Untold Stories of the E.R.
+https://aegis-cloudfront-1.tubi.video/a0b550d8-29c6-49f5-a4f7-939d9eeec962/master.m3u8
+#EXTINF:-1 tvg-id="60DaysInbyAEFastUS.us" tvg-name="60 Days In by A&E" group-title="美国｜电影电视剧",60 Days In by A&E
+https://d2b8jic9gadlvy.cloudfront.net/v1/aenetworks_60daysin_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="AMCenEspaolFastUS.us" tvg-name="AMC en Español" group-title="美国｜电影电视剧",AMC en Español
+https://pb-fmbyorn1d0n1n.akamaized.net/v1/amc_amcespanol_3/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="AxMenFastUS.us" tvg-name="Ax Men" group-title="美国｜电影电视剧",Ax Men
+https://d3kx0b11i5yg0n.cloudfront.net/v1/aenetworks_axmen_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="Crime247FastUS.us" tvg-name="Crime 24/7" group-title="美国｜电影电视剧",Crime 24/7
+https://pb-l3ocdsysqugbb.akamaized.net/v1/aenetworks_crime247_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="CrimeThrillHerFastUS.us" tvg-name="Crime ThrillHer" group-title="美国｜电影电视剧",Crime ThrillHer
+https://d1x6vwh5kyhcyb.cloudfront.net/v1/aenetworks_thrillher_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="CrimesCultsKillersFastUS.us" tvg-name="Crimes Cults Killers" group-title="美国｜电影电视剧",Crimes Cults Killers
+https://d3ox1t0pcya837.cloudfront.net/v1/aenetworks_kriminal_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="DangerTVFastUS.us" tvg-name="DangerTV" group-title="美国｜电影电视剧",DangerTV
+https://dk0n7jh428tzj.cloudfront.net/v1/dangertv/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="DealZoneFastUS.us" tvg-name="Deal Zone" group-title="美国｜电影电视剧",Deal Zone
+https://pb-2x4r5igjtn1o7.akamaized.net/v1/aenetworks_dealzone_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAFastUS.us" tvg-name="FIFA+" group-title="美国｜电影电视剧",FIFA+
+https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="FlippingNationFastUS.us" tvg-name="Flipping Nation" group-title="美国｜电影电视剧",Flipping Nation
+https://d21mkcgtx2frod.cloudfront.net/v1/aenetworks_flippingnation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="ForgedInFireFastUS.us" tvg-name="Forged In Fire" group-title="美国｜电影电视剧",Forged In Fire
+https://pb-7zbm16kmdn8iw.akamaized.net/v1/aenetworks_forgedinfire_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="GhostStoriesFastUS.us" tvg-name="Ghost Stories" group-title="美国｜电影电视剧",Ghost Stories
+https://d3qindbjv75wld.cloudfront.net/v1/ae_networks_unxplainedzonehauntings_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="HoardersbyAEFastUS.us" tvg-name="Hoarders by A&E" group-title="美国｜电影电视剧",Hoarders by A&E
+https://d1klo92zvoj2of.cloudfront.net/v1/aenetworks_hoarders_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="HungryFastUS.us" tvg-name="Hungry" group-title="美国｜电影电视剧",Hungry
+https://dos35knl8v49a.cloudfront.net/v1/food/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="ISurvivedFastUS.us" tvg-name="I Survived…" group-title="美国｜电影电视剧",I Survived…
+https://d1ewp56x5c748d.cloudfront.net/v1/aenetworks_i_survived_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="IceRoadTruckersFastUS.us" tvg-name="Ice Road Truckers" group-title="美国｜电影电视剧",Ice Road Truckers
+https://d27c7ivrw07fxl.cloudfront.net/v1/aenetworks_iceroadtruckers_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="LifetimeMovieFavoritesFastUS.us" tvg-name="Lifetime Movie Favorites" group-title="美国｜电影电视剧",Lifetime Movie Favorites
+https://pb-137agpk5fqieb.akamaized.net/v1/aenetworks_holidaymoviefavorites_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="MysteriesXploredFastUS.us" tvg-name="Mysteries Xplored" group-title="美国｜电影电视剧",Mysteries Xplored
+https://dwqz6akge0ila.cloudfront.net/v1/aenetworks_mysteriesxplored_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="PawnStarsFastUS.us" tvg-name="Pawn Stars" group-title="美国｜电影电视剧",Pawn Stars
+https://pb-jo4rx96uyjcxx.akamaized.net/v1/aenetworks_pawnstars_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="PerformFastUS.us" tvg-name="Perform" group-title="美国｜电影电视剧",Perform
+https://d3shpb2wdlx9qj.cloudfront.net/v1/aenetworks_perform_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="PFLFastUS.us" tvg-name="PFL" group-title="美国｜电影电视剧",PFL
+https://d2w9b8sam7j3zv.cloudfront.net/v1/pfl_pflmma_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="RoadRenegadesFastUS.us" tvg-name="Road Renegades" group-title="美国｜电影电视剧",Road Renegades
+https://pb-cy00m4ei0fe6a.akamaized.net/v1/aenetworks_roadrenegades_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="StorageWarsLAFastUS.us" tvg-name="Storage Wars LA" group-title="美国｜电影电视剧",Storage Wars LA
+https://pb-312sgyls2cddh.akamaized.net/v1/aenetworks_storagewarsla_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TheBobRossChannelFastUS.us" tvg-name="The Bob Ross Channel" group-title="美国｜电影电视剧",The Bob Ross Channel
+https://pb-yxyesssss0re7.akamaized.net/v1/cinedigm_entertainment_corp_thebobrosschannel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TheFirst48FastUS.us" tvg-name="The First 48" group-title="美国｜电影电视剧",The First 48
+https://pb-bp21lplgw5225.akamaized.net/v1/ae_networks_first48_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="TorqueFastUS.us" tvg-name="Torque" group-title="美国｜电影电视剧",Torque
+https://pb-57ztemps4qd39.akamaized.net/v1/aenetworks_torque_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="WitnesstoJusticeFastUS.us" tvg-name="Witness to Justice" group-title="美国｜电影电视剧",Witness to Justice
+https://dxwldsv8fdzik.cloudfront.net/v1/aenetworks_witnesstojustice_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="Cinevault80sFastUS.us" tvg-name="Cinevault 80s" group-title="美国｜电影电视剧",Cinevault 80s
+https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CinevaultClassicsFastUS.us" tvg-name="Cinevault Classics" group-title="美国｜电影电视剧",Cinevault Classics
+https://gsn-cinevault-classics-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CinevaultMurderandMayhemFastUS.us" tvg-name="Cinevault Murder and Mayhem" group-title="美国｜电影电视剧",Cinevault Murder and Mayhem
+https://gsn-cinevault-70s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CinevaultWesternsFastUS.us" tvg-name="Cinevault Westerns" group-title="美国｜电影电视剧",Cinevault Westerns
+https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCEarthFastUS.us" tvg-name="BBC Earth" group-title="美国｜自然科技",BBC Earth
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveNatureFastUS.us" tvg-name="Love Nature" group-title="美国｜自然科技",Love Nature
+https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MysteryScienceTheater3000FastUS.us" tvg-name="Mystery Science Theater 3000" group-title="美国｜自然科技",Mystery Science Theater 3000
+https://amg00163-shoutfactory-mst3k-xumo-r2pwd.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PBSNatureFastUS.us" tvg-name="PBS Nature" group-title="美国｜自然科技",PBS Nature
+https://amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheWalkingDeadUniverseFastUS.us" tvg-name="The Walking Dead Universe" group-title="美国｜自然科技",The Walking Dead Universe
+https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WildWestTVFastUS.us" tvg-name="Wild West TV" group-title="美国｜自然科技",Wild West TV
+https://linear-799.frequency.stream/dist/xumo/799/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergTVUS.us" tvg-name="Bloomberg TV US（财经）" group-title="美国｜财经",Bloomberg TV US（财经）
+https://bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-id="BloombergTVPlus.us" tvg-name="Bloomberg TV+（财经，4K HEVC）" group-title="美国｜财经",Bloomberg TV+（财经，4K HEVC）
 https://66e4bbba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnVFZQbHVzX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="SkyNews.uk" tvg-name="Sky News（英国）" group-title="英国 · 英语新闻",Sky News（英国）
-https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8?ads.cdn=https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com&ads.csid=sitesection:SkyNews:Web&manifest.mthost=7a38d30e7dd84cd0872ab4f691c38f58&manifest.region=mediatailor.eu-west-1.amazonaws.com
-#EXTINF:-1 tvg-id="TickerNews.au" tvg-name="Ticker（财经／科技）" group-title="澳大利亚 · 英语财经",Ticker（财经／科技）
-https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
-#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World（英语新闻，1440p）" group-title="土耳其 · 英语新闻 · 1440p",TRT World（英语新闻，1440p）
-https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1（综合，1440p）" group-title="土耳其 · 土语 · 1440p",TRT 1（综合，1440p）
-https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2（文化／电影，1440p）" group-title="土耳其 · 土语 · 1440p",TRT 2（文化／电影，1440p）
-https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk（少儿动画，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Çocuk（少儿动画，1440p）
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTGenc.tr" tvg-name="TRT Genç（青年／综艺，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Genç（青年／综艺，1440p）
-https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Müzik（音乐，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Müzik（音乐，1440p）
-https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber（新闻，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Haber（新闻，1440p）
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT Türk（国际综合，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Türk（国际综合，1440p）
-https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-name="TRT Diyanet Çocuk（少儿，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Diyanet Çocuk（少儿，1440p）
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTArabi.tr" tvg-name="TRT Arabi（阿语新闻，1440p）" group-title="土耳其 · 阿语新闻 · 1440p",TRT Arabi（阿语新闻，1440p）
-https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdî（综合，1440p）" group-title="土耳其 · 库尔德语 · 1440p",TRT Kurdî（综合，1440p）
-https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-name="TRT Avaz（多语文化，1440p）" group-title="土耳其 · 突厥语系多语 · 1440p",TRT Avaz（多语文化，1440p）
-https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="France24English.fr" tvg-name="France 24 English" group-title="其他地区 · 英语新闻",France 24 English
-https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="DWEnglish.de" tvg-name="DW English" group-title="其他地区 · 英语新闻",DW English
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
-#EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-name="Euronews English" group-title="其他地区 · 英语新闻",Euronews English
-https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-name="Al Jazeera English" group-title="其他地区 · 英语新闻",Al Jazeera English
-https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
-#EXTINF:-1 tvg-id="CNA.sg" tvg-name="CNA（新加坡）" group-title="其他地区 · 英语新闻",CNA（新加坡）
-https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-#EXTINF:-1 tvg-id="ABCNews.au" tvg-name="ABC News（澳大利亚）" group-title="其他地区 · 英语新闻",ABC News（澳大利亚）
-https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-#EXTINF:-1 tvg-id="AutenticTravel.de" tvg-name="Autentic Travel（旅行纪录片）" group-title="其他地区 · 英语旅行",Autentic Travel（旅行纪录片）
-https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV（户外运动／纪录片）" group-title="其他地区 · 英语户外",Red Bull TV（户外运动／纪录片）
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="CheddarNews.us" tvg-name="Cheddar News" group-title="美国｜财经",Cheddar News
+https://dbimudnc27pcx.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/cheddarLive-v2/cheddar.com/cheddar/playlist.m3u8
+#EXTINF:-1 tvg-id="YahooFinance.us" tvg-name="Yahoo Finance" group-title="美国｜财经",Yahoo Finance
+https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="ComercioTV.us" tvg-name="Comercio TV（美国西语财经）" group-title="美国｜财经",Comercio TV（美国西语财经）
+https://amg00082-tarima-amg00082c1-tunein-us-7960.playouts.now.amagi.tv/playlist/amg00082-tarima-comercio-tuneinus/playlist.m3u8
+#EXTINF:-1 tvg-id="CaliforniaMusicChannel.us" tvg-name="California Music Channel" group-title="美国｜音乐",California Music Channel
+https://cmc-ono.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CountryNetwork.us" tvg-name="The Country Network" group-title="美国｜音乐",The Country Network
+https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheBreakfastCluboniHeartRadioFastUS.us" tvg-name="The Breakfast Club on iHeartRadio" group-title="美国｜音乐",The Breakfast Club on iHeartRadio
+https://aegis-cloudfront-1.tubi.video/94121431-038e-4a12-9634-3978765cde03/playlist.m3u8
