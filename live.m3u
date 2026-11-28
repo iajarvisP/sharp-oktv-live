@@ -77,6 +77,12 @@ https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
 https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="港台电视 31（RTHK TV 31）" group-title="香港｜粤语综合",港台电视 31（RTHK TV 31）
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="MBOTV.hk" tvg-name="新城 MBO TV" group-title="香港｜粤语综合",新城 MBO TV
+https://1777604606.rsc.cdn77.org/1777604606/index.m3u8
+#EXTINF:-1 tvg-id="TVBJ1.NA" tvg-name="TVB 翡翠综合台 J1（北美版）" group-title="香港｜粤语海外发行",TVB 翡翠综合台 J1（北美版）
+https://amg01868-amg01868c6-tvbanywhere-us-4494.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbj1-tvbanywhereus/playlist.m3u8?ads.w=1920&ads.content_genre=drama&ads.ic=IAB1-7&ads.url=https%3A%2F%2Ftvbanywherena.com&ads.schain=%5BSCHAIN%5D&ads.idtype=afai&ads.gdpr=0&ads.gdpr_consent=0&ads.us_privacy=0&ads.coppa=0&ads.dnt=0&ads.app_store_url=%5BAPP_STORE_URL%5D&ads.h=1080&ads.cb=&ads.ip=&ads.ua=&ads.app_bundle=B07YQL61Q2&ads.app_name=tvbanywhere&ads.did=%7B%7Brandom.uuid%7D%7D&ads.device_make=%5BDEVICE_MAKE%5D&ads.device_model=%5BDEVICE_MODEL%5D&ads.user_type=free&ads.channel_name=tvbj1_free&ads.rating=tv-g&ads.lmt=0&ads.content_custom_1_param=tvbj1_free
+#EXTINF:-1 tvg-id="HK_TVB_PEARL_DRAMA" tvg-name="TVB 明珠剧集台（北美版）" group-title="香港｜粤语海外发行",TVB 明珠剧集台（北美版）
+https://amg01868-tvb-amg01868c1-tvbanywhere-us-1782.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbpearldrama-tvbanywhereus/playlist.m3u8?ads.w=%5BWIDTH%5D&ads.h=%5BHEIGHT%5D&ads.cb=%5BCACHEBUSTER%5D&ads.ip=%5BIP%5D&ads.ua=%5BUSER_AGENT%5D&ads.app_bundle=B07YQL61Q2&ads.app_name=%5BAPP_NAME%5D&ads.did=%7B%7Brandom.uuid%7D%7D&ads.device_make=%5BDEVICE_MAKE%5D&ads.device_model=%5BDEVICE_MODEL%5D
 #EXTINF:-1 tvg-id="BeINSportsXtraUS.us" tvg-name="beIN SPORTS XTRA（美国版）" group-title="美国｜体育",beIN SPORTS XTRA（美国版）
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" group-title="美国｜体育",NBC Sports NOW
