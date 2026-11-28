@@ -1,0 +1,139 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK WORLD-JAPAN（新闻／文化旅行）" group-title="日本 · 英语",NHK WORLD-JAPAN（新闻／文化旅行）
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="NTVNews.jp" tvg-name="日テレNEWS（Rチャンネル）" group-title="日本 · 日语新闻",日テレNEWS（Rチャンネル）
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="FNNPrimeOnline.jp" tvg-name="FNN プライムオンライン（Rチャンネル）" group-title="日本 · 日语新闻",FNN プライムオンライン（Rチャンネル）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="MBSNews.jp" tvg-name="MBSニュース（Rチャンネル）" group-title="日本 · 日语新闻",MBSニュース（Rチャンネル）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="Weathernews.jp" tvg-name="ウェザーニュースLiVE（天气）" group-title="日本 · 日语新闻",ウェザーニュースLiVE（天气）
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-id="TezukaRChannel.jp" tvg-name="手塚プロダクションTV（动画）" group-title="日本 · 日语娱乐",手塚プロダクションTV（动画）
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="EnkaRChannel.jp" tvg-name="演歌・歌謡（音乐）" group-title="日本 · 日语娱乐",演歌・歌謡（音乐）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="ShogiRChannel.jp" tvg-name="将棋（Rチャンネル）" group-title="日本 · 日语娱乐",将棋（Rチャンネル）
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" group-title="日本 · 日语购物",ショップチャンネル
+https://stream3.shopch.jp/HLS/master.m3u8
+#EXTINF:-1 tvg-id="QVC.jp" tvg-name="QVC Japan" group-title="日本 · 日语购物",QVC Japan
+https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="港台电视 31（RTHK TV 31）" group-title="香港 · 粤语",港台电视 31（RTHK TV 31）
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="TaiwanPlusTV.tw" tvg-name="TaiwanPlus TV（新闻／文化旅行）" group-title="台湾 · 英语",TaiwanPlus TV（新闻／文化旅行）
+https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="BeautifulLifeTV.tw" tvg-name="人间卫视 BLTV（文化／佛教）" group-title="台湾 · 国语文化",人间卫视 BLTV（文化／佛教）
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="CGNTVChinese.tw" tvg-name="CGN 中文台（福音／文化）" group-title="台湾 · 国语文化",CGN 中文台（福音／文化）
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV（新闻／文化）" group-title="韩国 · 英语",Arirang TV（新闻／文化）
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KTV.kr" tvg-name="KTV 국민방송（公共事务）" group-title="韩国 · 韩语",KTV 국민방송（公共事务）
+https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="GugakTV.kr" tvg-name="국악방송 Gugak TV（传统音乐）" group-title="韩国 · 韩语",국악방송 Gugak TV（传统音乐）
+https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="EBS1TV.kr" tvg-name="EBS 1（教育／纪录片）" group-title="韩国 · 韩语",EBS 1（教育／纪录片）
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="EBS2TV.kr" tvg-name="EBS 2（教育）" group-title="韩国 · 韩语",EBS 2（教育）
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCDaejeon.kr" tvg-name="大田 MBC（地方综合）" group-title="韩国 · 韩语地方电视",大田 MBC（地方综合）
+https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCChuncheon.kr" tvg-name="春川 MBC（地方综合）" group-title="韩国 · 韩语地方电视",春川 MBC（地方综合）
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCDaegu.kr" tvg-name="大邱 MBC（地方综合，480p）" group-title="韩国 · 韩语地方电视",大邱 MBC（地方综合，480p）
+https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCYeosu.kr" tvg-name="丽水 MBC（地方综合）" group-title="韩国 · 韩语地方电视",丽水 MBC（地方综合）
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KBCTV.kr" tvg-name="KBC 光州广播（SBS 地方联播）" group-title="韩国 · 韩语地方电视",KBC 光州广播（SBS 地方联播）
+https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="UBCTV.kr" tvg-name="UBC 蔚山广播（SBS 地方联播）" group-title="韩国 · 韩语地方电视",UBC 蔚山广播（SBS 地方联播）
+https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
+#EXTINF:-1 tvg-id="EBSKids.kr" tvg-name="EBS Kids（韩语少儿，400p）" group-title="韩国 · 韩语少儿",EBS Kids（韩语少儿，400p）
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" group-title="北美 · 美国英语",CBS News 24/7
+https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW（Xumo）" group-title="北美 · 美国英语",NBC News NOW（Xumo）
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+#EXTINF:-1 tvg-id="BloombergTVUS.us" tvg-name="Bloomberg TV US（财经）" group-title="北美 · 美国英语",Bloomberg TV US（财经）
+https://bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-id="ScrippsNews.us" tvg-name="Scripps News" group-title="北美 · 美国英语",Scripps News
+https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
+#EXTINF:-1 tvg-id="PBSKids.us" tvg-name="PBS KIDS（儿童节目）" group-title="北美 · 美国英语",PBS KIDS（儿童节目）
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 tvg-id="CityNewsToronto.ca" tvg-name="CityNews Toronto" group-title="北美 · 加拿大英语",CityNews Toronto
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsCalgary.ca" tvg-name="CityNews Calgary" group-title="北美 · 加拿大英语",CityNews Calgary
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsVancouver.ca" tvg-name="CityNews Vancouver" group-title="北美 · 加拿大英语",CityNews Vancouver
+https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1 tvg-id="CreateTV.us" tvg-name="Create TV（烹饪／旅行／手作）" group-title="北美 · 美国英语 · 生活旅行",Create TV（烹饪／旅行／手作）
+https://create.lls.pbs.org/index.m3u8
+#EXTINF:-1 tvg-id="PTN.us" tvg-name="Pocono Television Network（宾州旅行）" group-title="北美 · 美国英语 · 生活旅行",Pocono Television Network（宾州旅行）
+https://dfoiz3dv1euv7.cloudfront.net/ptnlive-s3/live1.m3u8
+#EXTINF:-1 tvg-id="DocumentaryPlus.us" tvg-name="Documentary+ International（纪录片）" group-title="北美 · 美国英语 · 纪录片",Documentary+ International（纪录片）
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="KQEDPlus.us" tvg-name="KQED Plus（公共电视）" group-title="北美 · 美国英语 · 公共电视",KQED Plus（公共电视）
+https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
+#EXTINF:-1 tvg-id="KVIE2.us" tvg-name="KVIE2（公共电视）" group-title="北美 · 美国英语 · 公共电视",KVIE2（公共电视）
+https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
+#EXTINF:-1 tvg-id="HallmarkMoviesMore.us" tvg-name="Hallmark Movies & More" group-title="北美 · 美国英语 · 影视",Hallmark Movies & More
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 tvg-id="IONPlus.us" tvg-name="ION Plus（英语剧集）" group-title="北美 · 美国英语 · 影视",ION Plus（英语剧集）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
+#EXTINF:-1 tvg-id="RetroTV.us" tvg-name="Retro TV（经典剧集）" group-title="北美 · 美国英语 · 影视",Retro TV（经典剧集）
+https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
+#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-name="The Wu Tang Collection（功夫片）" group-title="北美 · 美国英语 · 影视",The Wu Tang Collection（功夫片）
+https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
+#EXTINF:-1 tvg-id="CourtTV.us" tvg-name="Court TV（庭审／法治）" group-title="北美 · 美国英语 · 新闻",Court TV（庭审／法治）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
+#EXTINF:-1 tvg-id="FOXWeather.us" tvg-name="FOX Weather" group-title="北美 · 美国英语 · 天气",FOX Weather
+https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1 tvg-id="WeatherNation.us" tvg-name="WeatherNation" group-title="北美 · 美国英语 · 天气",WeatherNation
+https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
+#EXTINF:-1 tvg-id="GustoTV.ca" tvg-name="Gusto TV（美食）" group-title="北美 · 加拿大英语 · 生活",Gusto TV（美食）
+https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergTVPlus.us" tvg-name="Bloomberg TV+（财经，4K HEVC）" group-title="北美 · 美国英语 · 4K",Bloomberg TV+（财经，4K HEVC）
+https://66e4bbba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnVFZQbHVzX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="SkyNews.uk" tvg-name="Sky News（英国）" group-title="英国 · 英语新闻",Sky News（英国）
+https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8?ads.cdn=https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com&ads.csid=sitesection:SkyNews:Web&manifest.mthost=7a38d30e7dd84cd0872ab4f691c38f58&manifest.region=mediatailor.eu-west-1.amazonaws.com
+#EXTINF:-1 tvg-id="TickerNews.au" tvg-name="Ticker（财经／科技）" group-title="澳大利亚 · 英语财经",Ticker（财经／科技）
+https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World（英语新闻，1440p）" group-title="土耳其 · 英语新闻 · 1440p",TRT World（英语新闻，1440p）
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1（综合，1440p）" group-title="土耳其 · 土语 · 1440p",TRT 1（综合，1440p）
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2（文化／电影，1440p）" group-title="土耳其 · 土语 · 1440p",TRT 2（文化／电影，1440p）
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Çocuk（少儿动画，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Çocuk（少儿动画，1440p）
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTGenc.tr" tvg-name="TRT Genç（青年／综艺，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Genç（青年／综艺，1440p）
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Müzik（音乐，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Müzik（音乐，1440p）
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT Haber（新闻，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Haber（新闻，1440p）
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT Türk（国际综合，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Türk（国际综合，1440p）
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-name="TRT Diyanet Çocuk（少儿，1440p）" group-title="土耳其 · 土语 · 1440p",TRT Diyanet Çocuk（少儿，1440p）
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTArabi.tr" tvg-name="TRT Arabi（阿语新闻，1440p）" group-title="土耳其 · 阿语新闻 · 1440p",TRT Arabi（阿语新闻，1440p）
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdî（综合，1440p）" group-title="土耳其 · 库尔德语 · 1440p",TRT Kurdî（综合，1440p）
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-name="TRT Avaz（多语文化，1440p）" group-title="土耳其 · 突厥语系多语 · 1440p",TRT Avaz（多语文化，1440p）
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="France24English.fr" tvg-name="France 24 English" group-title="其他地区 · 英语新闻",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="DWEnglish.de" tvg-name="DW English" group-title="其他地区 · 英语新闻",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-name="Euronews English" group-title="其他地区 · 英语新闻",Euronews English
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-name="Al Jazeera English" group-title="其他地区 · 英语新闻",Al Jazeera English
+https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
+#EXTINF:-1 tvg-id="CNA.sg" tvg-name="CNA（新加坡）" group-title="其他地区 · 英语新闻",CNA（新加坡）
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="ABCNews.au" tvg-name="ABC News（澳大利亚）" group-title="其他地区 · 英语新闻",ABC News（澳大利亚）
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="AutenticTravel.de" tvg-name="Autentic Travel（旅行纪录片）" group-title="其他地区 · 英语旅行",Autentic Travel（旅行纪录片）
+https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
