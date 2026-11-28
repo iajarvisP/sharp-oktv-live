@@ -9,16 +9,50 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rak
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="Weathernews.jp" tvg-name="ウェザーニュースLiVE（天气）" group-title="日本 · 日语新闻",ウェザーニュースLiVE（天气）
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-id="FastEntNews.jp" tvg-name="エンタメニュース（娱乐资讯）" group-title="日本 · 日语新闻",エンタメニュース（娱乐资讯）
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
 #EXTINF:-1 tvg-id="TezukaRChannel.jp" tvg-name="手塚プロダクションTV（动画）" group-title="日本 · 日语娱乐",手塚プロダクションTV（动画）
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-anime5-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="EnkaRChannel.jp" tvg-name="演歌・歌謡（音乐）" group-title="日本 · 日语娱乐",演歌・歌謡（音乐）
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-enka-cmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="ShogiRChannel.jp" tvg-name="将棋（Rチャンネル）" group-title="日本 · 日语娱乐",将棋（Rチャンネル）
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-shogicmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-id="FastJidaigeki.jp" tvg-name="時代劇TV（时代剧）" group-title="日本 · 日语娱乐",時代劇TV（时代剧）
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+#EXTINF:-1 tvg-id="LeminoTVFast.jp" tvg-name="LeminoTV（综艺）" group-title="日本 · 日语娱乐",LeminoTV（综艺）
+https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+#EXTINF:-1 tvg-id="FastEntAsia.jp" tvg-name="エンタメ・アジア（亚洲剧集）" group-title="日本 · 日语娱乐",エンタメ・アジア（亚洲剧集）
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+#EXTINF:-1 tvg-id="AnimaxFree.jp" tvg-name="アニマックス FREE（动画）" group-title="日本 · 日语娱乐",アニマックス FREE（动画）
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
 #EXTINF:-1 tvg-id="ShopChannel.jp" tvg-name="ショップチャンネル" group-title="日本 · 日语购物",ショップチャンネル
 https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-id="QVC.jp" tvg-name="QVC Japan" group-title="日本 · 日语购物",QVC Japan
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
+#EXTINF:-1 tvg-id="RurubuMirutabi.jp" tvg-name="観るたび by るるぶ（旅行）" group-title="日本 · 日语旅行",観るたび by るるぶ（旅行）
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 tvg-id="FastCampOutdoor.jp" tvg-name="キャンプ・アウトドア（露营户外）" group-title="日本 · 日语旅行",キャンプ・アウトドア（露营户外）
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+#EXTINF:-1 tvg-id="MarugotoHokkaido.jp" tvg-name="丸ごと北海道（地方节目精选）" group-title="日本 · 日语地方节目",丸ごと北海道（地方节目精选）
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 tvg-id="TokaiLocipo.jp" tvg-name="東海ロキポ（地方节目精选）" group-title="日本 · 日语地方节目",東海ロキポ（地方节目精选）
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 tvg-id="MarugotoKyushu.jp" tvg-name="丸ごと九州（地方节目精选）" group-title="日本 · 日语地方节目",丸ごと九州（地方节目精选）
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 tvg-id="FastBusinessPremium.jp" tvg-name="ビジネス・プレミアム（财经专题）" group-title="日本 · 日语财经",ビジネス・プレミアム（财经专题）
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+#EXTINF:-1 tvg-id="PiaRakugo.jp" tvg-name="ぴあ落語ざんまい（落语）" group-title="日本 · 日语文化",ぴあ落語ざんまい（落语）
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+#EXTINF:-1 tvg-id="IgoShogiLight.jp" tvg-name="囲碁・将棋ライト" group-title="日本 · 日语文化",囲碁・将棋ライト
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+#EXTINF:-1 tvg-id="FastPetTV.jp" tvg-name="ペットTV（宠物）" group-title="日本 · 日语生活",ペットTV（宠物）
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+#EXTINF:-1 tvg-id="FastKyoGohan.jp" tvg-name="今日のごはんなに？（美食）" group-title="日本 · 日语生活",今日のごはんなに？（美食）
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 tvg-id="FashionPlusJP.jp" tvg-name="FASHIONPLUS（时尚）" group-title="日本 · 日语生活",FASHIONPLUS（时尚）
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+#EXTINF:-1 tvg-id="GolfLifeFast.jp" tvg-name="GOLF LIFE（高尔夫）" group-title="日本 · 日语体育",GOLF LIFE（高尔夫）
+https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="港台电视 31（RTHK TV 31）" group-title="香港 · 粤语",港台电视 31（RTHK TV 31）
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="TaiwanPlusTV.tw" tvg-name="TaiwanPlus TV（新闻／文化旅行）" group-title="台湾 · 英语",TaiwanPlus TV（新闻／文化旅行）
@@ -137,3 +171,5 @@ https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 tvg-id="AutenticTravel.de" tvg-name="Autentic Travel（旅行纪录片）" group-title="其他地区 · 英语旅行",Autentic Travel（旅行纪录片）
 https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV（户外运动／纪录片）" group-title="其他地区 · 英语户外",Red Bull TV（户外运动／纪录片）
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
