@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="TBSNewsDigYahooJPTrial.jp" tvg-name="TBS NEWS DIG（Yahoo日本分发｜待测）" group-title="日本｜新增新闻线路·待测",TBS NEWS DIG（Yahoo日本分发｜待测）
+https://dp57jmgi8kb6i.cloudfront.net/out/v1/197c216d82a449f89c55f451d995daed/index_7.m3u8
+#EXTINF:-1 tvg-id="NTVNews24DirectTrial.jp" tvg-name="日テレNEWS24（独立线路｜待测）" group-title="日本｜新增新闻线路·待测",日テレNEWS24（独立线路｜待测）
+https://n24-cdn-live-b.ntv.co.jp/ch01/index.m3u8
 #EXTINF:-1 tvg-id="NHKWorldPremiumScheduled.jp" tvg-name="NHK 海外日语新闻（分时直播｜待电视验证）" group-title="日本｜实时新闻·分时直播",NHK 海外日语新闻（分时直播｜待电视验证）
 https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-id="GolfLifeFast.jp" tvg-name="GOLF LIFE（高尔夫）" group-title="日本｜体育",GOLF LIFE（高尔夫）
