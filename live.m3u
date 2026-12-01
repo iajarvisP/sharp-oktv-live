@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="NHKWorldPremiumScheduled.jp" tvg-name="NHK 海外日语新闻（分时直播｜待电视验证）" group-title="日本｜实时新闻·分时直播",NHK 海外日语新闻（分时直播｜待电视验证）
+https://masterpl.hls.nhkworld.jp/hls/wp/live/master.m3u8
 #EXTINF:-1 tvg-id="GolfLifeFast.jp" tvg-name="GOLF LIFE（高尔夫）" group-title="日本｜体育",GOLF LIFE（高尔夫）
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
 #EXTINF:-1 tvg-id="NTVProWrestling.jp" tvg-name="NTV Pro Wrestling（日视摔角）" group-title="日本｜体育",NTV Pro Wrestling（日视摔角）
