@@ -765,3 +765,7 @@ https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/play
 https://aegis-cloudfront-1.tubi.video/94121431-038e-4a12-9634-3978765cde03/playlist.m3u8
 #EXTINF:-1 tvg-id="PhoenixHongKongFLVTrial.hk" tvg-name="凤凰卫视香港台（720p｜连续播放待测）" group-title="香港｜新增直播线路·待测",凤凰卫视香港台（720p｜连续播放待测）
 http://dispatch.fengshows.cn:8484/live/0701phk72.flv
+#EXTINF:-1 tvg-id="PhoenixInfoNewsFLVTrial.hk" tvg-name="凤凰卫视资讯台（720p｜连续播放待测）" group-title="香港｜新增直播线路·待测",凤凰卫视资讯台（720p｜连续播放待测）
+http://dispatch.fengshows.cn:8484/live/0701pin72.flv
+#EXTINF:-1 tvg-id="PhoenixChineseFLVTrial.hk" tvg-name="凤凰卫视中文台（720p｜连续播放待测）" group-title="香港｜新增直播线路·待测",凤凰卫视中文台（720p｜连续播放待测）
+http://dispatch.fengshows.cn:8484/live/0701pcc72.flv
