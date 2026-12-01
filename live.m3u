@@ -769,3 +769,5 @@ http://dispatch.fengshows.cn:8484/live/0701phk72.flv
 http://dispatch.fengshows.cn:8484/live/0701pin72.flv
 #EXTINF:-1 tvg-id="PhoenixChineseFLVTrial.hk" tvg-name="凤凰卫视中文台（720p｜连续播放待测）" group-title="香港｜新增直播线路·待测",凤凰卫视中文台（720p｜连续播放待测）
 http://dispatch.fengshows.cn:8484/live/0701pcc72.flv
+#EXTINF:-1 tvg-id="TocochanNewsScheduled.jp" tvg-name="トコチャンニュース（静冈｜分时直播）" group-title="日本｜地方新闻·分时直播",トコチャンニュース（静冈｜分时直播）
+https://d3tkxhuhdmyowb.cloudfront.net/out/v1/295bae07d8c64918bc38a878fa147902/index.m3u8
