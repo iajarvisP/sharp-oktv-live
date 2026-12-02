@@ -773,3 +773,19 @@ http://dispatch.fengshows.cn:8484/live/0701pcc72.flv
 https://d3tkxhuhdmyowb.cloudfront.net/out/v1/295bae07d8c64918bc38a878fa147902/index.m3u8
 #EXTINF:-1 tvg-id="StockVoiceTV.jp" tvg-name="STOCKVOICE TV（TOKYO MX2 等财经节目分时同播）" group-title="日本｜财经节目·分时同播",STOCKVOICE TV（TOKYO MX2 等财经节目分时同播）
 https://p14080-live02.videog.jp/stockvoice/abr-streamnt/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="HOYTV.hk" tvg-name="HOY TV 77" tvg-logo="https://i.imgur.com/NfVZPTT.png" group-title="香港｜新增线路·待测",HOY TV 77（官方自适应HLS・需香港节点・待测）
+https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
+#EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk" tvg-name="HOY 国际财经台 76" tvg-logo="https://i.imgur.com/jaIdkbz.png" group-title="香港｜新增线路·待测",HOY 76 国际财经台（官方HLS・需香港节点・待测）
+https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
+#EXTINF:-1 tvg-id="HOYInfotainment.hk" tvg-name="HOY 资讯台 78" tvg-logo="https://i.imgur.com/LNokYLQ.png" group-title="香港｜新增线路·待测",HOY 78 资讯台（官方HLS・需香港节点・待测）
+https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
+#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="港台电视32" tvg-logo="https://i.imgur.com/MXLuUoU.png" group-title="香港｜新增线路·待测",港台电视32（官方Akamai・需香港节点・待测）
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV33.hk" tvg-name="港台电视33" tvg-logo="https://i.imgur.com/2MProun.png" group-title="香港｜新增线路·待测",港台电视33（官方Akamai・需香港节点・待测）
+https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV34.hk" tvg-name="港台电视34" tvg-logo="https://i.imgur.com/Kq5A6Qn.png" group-title="香港｜新增线路·待测",港台电视34（官方Akamai・需香港节点・待测）
+https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV35.hk" tvg-name="港台电视35" tvg-logo="https://i.imgur.com/FQmNKDS.png" group-title="香港｜新增线路·待测",港台电视35（官方Akamai・需香港节点・待测）
+https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
+#EXTINF:-1 tvg-id="TOKYOMX.jp" tvg-name="TOKYO MX チャンネル" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/108_mx.png" group-title="日本｜新增线路·待测",TOKYO MX 频道（Rakuten R-Channel・云端504・待测）
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-tokyomx-cmaf-rakutenjp/playlist.m3u8
